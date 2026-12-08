@@ -1,6 +1,6 @@
 # 🏰 Eproperty Clinic
 
-A full-stack, enterprise-grade rental marketplace and PropTech management platform engineered specifically for **Jaipur, Rajasthan**. Connects verified property owners directly with genuine tenants with 0% brokerage fees, manual ownership auditing (JVVNL bills / Registry), 2FA SMS security, and automated cloud sync.
+A full-stack, enterprise-grade rental marketplace and PropTech management platform engineered specifically for Nagpur. Connects verified property owners directly with genuine tenants with 0% brokerage fees, manual ownership auditing (JVVNL bills / Registry), and automated cloud sync.
 
 ---
 
