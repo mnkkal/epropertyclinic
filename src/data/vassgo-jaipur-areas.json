@@ -1,0 +1,6114 @@
+[
+ {
+  "area": "Vaishali Nagar",
+  "pins": "302021",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "West",
+  "top20_order": "1"
+ },
+ {
+  "area": "Mansarovar",
+  "pins": "302020",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "South-West",
+  "top20_order": "2"
+ },
+ {
+  "area": "Jagatpura",
+  "pins": "302017",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "South-East",
+  "top20_order": "3"
+ },
+ {
+  "area": "C-Scheme",
+  "pins": "302001",
+  "pin_source": "VASSGO list",
+  "aliases": "C Scheme",
+  "zone": "Central",
+  "top20_order": "4"
+ },
+ {
+  "area": "Malviya Nagar",
+  "pins": "302017",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "South",
+  "top20_order": "5"
+ },
+ {
+  "area": "Civil Lines",
+  "pins": "302006",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "Central",
+  "top20_order": "6"
+ },
+ {
+  "area": "Raja Park",
+  "pins": "302004",
+  "pin_source": "VASSGO list",
+  "aliases": "Rajapark",
+  "zone": "East",
+  "top20_order": "7"
+ },
+ {
+  "area": "Jhotwara",
+  "pins": "302012",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "North-West",
+  "top20_order": "8"
+ },
+ {
+  "area": "Tonk Road",
+  "pins": "302015 / 302018",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "South",
+  "top20_order": "9"
+ },
+ {
+  "area": "Ajmer Road",
+  "pins": "302006",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "West",
+  "top20_order": "10"
+ },
+ {
+  "area": "Bani Park",
+  "pins": "302016",
+  "pin_source": "India Post",
+  "aliases": "Banipark",
+  "zone": "Central",
+  "top20_order": "11"
+ },
+ {
+  "area": "Vidhyadhar Nagar",
+  "pins": "302039",
+  "pin_source": "India Post",
+  "aliases": "Vidyadhar Nagar",
+  "zone": "North",
+  "top20_order": "12"
+ },
+ {
+  "area": "Pratap Nagar",
+  "pins": "302033",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "South-East",
+  "top20_order": "13"
+ },
+ {
+  "area": "Durgapura",
+  "pins": "302018",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "South",
+  "top20_order": "14"
+ },
+ {
+  "area": "Shyam Nagar",
+  "pins": "302019",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "West",
+  "top20_order": "15"
+ },
+ {
+  "area": "Sodala",
+  "pins": "302006 / 302019",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "West",
+  "top20_order": "16"
+ },
+ {
+  "area": "Jawahar Nagar",
+  "pins": "302004",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "East",
+  "top20_order": "17"
+ },
+ {
+  "area": "Tilak Nagar",
+  "pins": "302004",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "East",
+  "top20_order": "18"
+ },
+ {
+  "area": "Gandhi Nagar",
+  "pins": "302015",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "South",
+  "top20_order": "19"
+ },
+ {
+  "area": "Bapu Nagar",
+  "pins": "302015",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "South",
+  "top20_order": "20"
+ },
+ {
+  "area": "A C Jobner",
+  "pins": "303329",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Achalpura",
+  "pins": "303908",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Achrol",
+  "pins": "303002",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Outskirts",
+  "top20_order": ""
+ },
+ {
+  "area": "Adarsh Nagar",
+  "pins": "302004",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "East",
+  "top20_order": ""
+ },
+ {
+  "area": "Agra Road",
+  "pins": "302031",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "East",
+  "top20_order": ""
+ },
+ {
+  "area": "Airport Sanganer",
+  "pins": "302029",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Ajairajpura",
+  "pins": "303007",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Ajmeri Gate",
+  "pins": "302001",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Akhepura",
+  "pins": "302013",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Akoda",
+  "pins": "303338",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Akodiya",
+  "pins": "303901",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Alisar",
+  "pins": "303801",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Amarpura",
+  "pins": "303804",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Amarsar",
+  "pins": "303601",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Ambabari",
+  "pins": "302039",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Amer",
+  "pins": "302028",
+  "pin_source": "India Post",
+  "aliases": "Amber",
+  "zone": "North",
+  "top20_order": ""
+ },
+ {
+  "area": "Amer Clark Hotel",
+  "pins": "302018",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Amer Road",
+  "pins": "302002",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Amloda",
+  "pins": "303120",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Amrapali Circle",
+  "pins": "302021",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Anand Lok",
+  "pins": "",
+  "pin_source": "none - user types PIN",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Anand Nagar",
+  "pins": "",
+  "pin_source": "none - user types PIN",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Anand Puri",
+  "pins": "302004",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Anantpura",
+  "pins": "303302 / 303704 / 303712",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Andhi",
+  "pins": "303001",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Anita Colony",
+  "pins": "",
+  "pin_source": "none - user types PIN",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Antela",
+  "pins": "303119",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Arjun Lal Sethi Nagar",
+  "pins": "302004",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Arjun Nagar",
+  "pins": "302015",
+  "pin_source": "Housing.com",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Arp Dhelana",
+  "pins": "303908",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Asalpur",
+  "pins": "303604",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Ashok Nagar",
+  "pins": "302001",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Central",
+  "top20_order": ""
+ },
+ {
+  "area": "Astikalan",
+  "pins": "303602",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Awania",
+  "pins": "303007",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "B2 Bypass",
+  "pins": "",
+  "pin_source": "none - user types PIN",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Bad Ke Balaji",
+  "pins": "302042",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Badanpura",
+  "pins": "303905",
+  "pin_source": "Village directory",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Badapadampura",
+  "pins": "303903",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Badhal",
+  "pins": "303602",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Badi Chaupar",
+  "pins": "302002",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Badi Jori",
+  "pins": "303103",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Badodia",
+  "pins": "303103",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Badwa",
+  "pins": "303305",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Bagawas",
+  "pins": "303603",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Bagawas Ahiran",
+  "pins": "303119",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Bagawas Choriyasi",
+  "pins": "303119",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Bagrana",
+  "pins": "",
+  "pin_source": "none - user types PIN",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Bagru",
+  "pins": "303007",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Outskirts",
+  "top20_order": ""
+ },
+ {
+  "area": "Bagwara",
+  "pins": "303805",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Bais Godam",
+  "pins": "302006",
+  "pin_source": "VASSGO list",
+  "aliases": "22 Godam",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Bajaj Nagar",
+  "pins": "302015",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "South",
+  "top20_order": ""
+ },
+ {
+  "area": "Bajaj Nagar Enclave",
+  "pins": "302015",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Bajrangpura",
+  "pins": "303119",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Balawala",
+  "pins": "303905",
+  "pin_source": "Houssed",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Banar",
+  "pins": "303105",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Bandha Jamwaramgarh",
+  "pins": "303109",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Banethi",
+  "pins": "303105",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Bansa",
+  "pins": "303806",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Banskho",
+  "pins": "303305",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Bapu Bazaar",
+  "pins": "302003",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Barkat Nagar",
+  "pins": "302015",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "South",
+  "top20_order": ""
+ },
+ {
+  "area": "Barnagar",
+  "pins": "303106",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Barodiya",
+  "pins": "303908",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Baroni",
+  "pins": "",
+  "pin_source": "none - user types PIN",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Bas Badwa",
+  "pins": "303302",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Baseri Khurd",
+  "pins": "303603",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Basna",
+  "pins": "302028",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Bassi",
+  "pins": "303301",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Outskirts",
+  "top20_order": ""
+ },
+ {
+  "area": "Bassi Chak",
+  "pins": "303301",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Bassi Naga",
+  "pins": "303706",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Bassi So Jaipur",
+  "pins": "303301",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Beelwadi",
+  "pins": "303102",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Begas",
+  "pins": "303007",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Behlod",
+  "pins": "303120",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Benad Road",
+  "pins": "302012",
+  "pin_source": "VASSGO list",
+  "aliases": "Benar Road",
+  "zone": "North-West",
+  "top20_order": ""
+ },
+ {
+  "area": "Benada",
+  "pins": "303301",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Beri",
+  "pins": "303105",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Bhabroo",
+  "pins": "303119",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Bhadwa",
+  "pins": "303328",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Bhagirath Nagar",
+  "pins": "",
+  "pin_source": "none - user types PIN",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Bhainsawa",
+  "pins": "303603",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Bhainslana",
+  "pins": "303107",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Bhaislana",
+  "pins": "303328",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Bhalloji",
+  "pins": "303110",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Bhambhoria",
+  "pins": "302026",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Bhamod",
+  "pins": "303003",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Bhamori",
+  "pins": "303706",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Bhan Nagar",
+  "pins": "302021",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Bhankari",
+  "pins": "303110",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Bhankrota",
+  "pins": "302026",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "West",
+  "top20_order": ""
+ },
+ {
+  "area": "Bhanpur Kalan",
+  "pins": "302028 / 302046",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Bhapura",
+  "pins": "303904",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Bhato Ki Gali",
+  "pins": "303701",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Bhawani",
+  "pins": "303001",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Bhojpura",
+  "pins": "303328",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Bhonawas",
+  "pins": "303106",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Bhopawa",
+  "pins": "303807",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Bhura Tiba",
+  "pins": "302001",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Bhuranpura",
+  "pins": "303002",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Bhuri Baraja",
+  "pins": "303107",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Bhurthal",
+  "pins": "303704",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Bhutera",
+  "pins": "303712",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Bichi",
+  "pins": "303006",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Bichoon",
+  "pins": "303604",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Bichun",
+  "pins": "",
+  "pin_source": "none - user types PIN",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Bidara",
+  "pins": "303103",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Bilanderpur",
+  "pins": "303803",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Bilochi",
+  "pins": "303805",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Bilod",
+  "pins": "302028",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Bilwa",
+  "pins": "302022",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Bindayaka",
+  "pins": "302012",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Birsana",
+  "pins": "303001",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Biseswarji",
+  "pins": "",
+  "pin_source": "none - user types PIN",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Bishangarh",
+  "pins": "303104",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Bobadi",
+  "pins": "303120",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Bobas",
+  "pins": "303124 / 303338",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Booj",
+  "pins": "303109",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Boraj",
+  "pins": "303338",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Boytawala",
+  "pins": "302012",
+  "pin_source": "Village directory",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Brahmpuri",
+  "pins": "302002",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "Walled City",
+  "top20_order": ""
+ },
+ {
+  "area": "Brijlalpura",
+  "pins": "",
+  "pin_source": "none - user types PIN",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Buchara",
+  "pins": "303106",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Budhsinghpura",
+  "pins": "302029",
+  "pin_source": "Housing.com",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Burthal",
+  "pins": "303012",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "C.P.M.G",
+  "pins": "302001",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Chainpura",
+  "pins": "303348",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Chaksu",
+  "pins": "303901",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Outskirts",
+  "top20_order": ""
+ },
+ {
+  "area": "Chakwada",
+  "pins": "303005",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Chandamakalan",
+  "pins": "303006",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Chandlai",
+  "pins": "303903",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Chandpol",
+  "pins": "302001",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Chandpole",
+  "pins": "302001",
+  "pin_source": "VASSGO list",
+  "aliases": "Chandpole Bazar",
+  "zone": "Walled City",
+  "top20_order": ""
+ },
+ {
+  "area": "Chandwaji",
+  "pins": "303104",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Chanwandia",
+  "pins": "303301",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Charanwas",
+  "pins": "303804",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Chatarpura",
+  "pins": "303701",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Chaturbhuj",
+  "pins": "303108",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Cheethwari",
+  "pins": "303805",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Chetawala",
+  "pins": "303704",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Chhandel Kalan",
+  "pins": "303901",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Chhapra Kalan (Shahpura)",
+  "pins": "303103",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Chhapra Khurd",
+  "pins": "303103",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Chhardera",
+  "pins": "303105",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Chharsa",
+  "pins": "303120",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Chhitoli",
+  "pins": "303102",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Chimanpura",
+  "pins": "303103 / 303105",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Chinoi",
+  "pins": "303801",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Chirnotiya",
+  "pins": "303328",
+  "pin_source": "Village directory",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Chitanu Kalan",
+  "pins": "303104",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Chitrakoot",
+  "pins": "302021",
+  "pin_source": "VASSGO list",
+  "aliases": "Chitrakoot Colony",
+  "zone": "West",
+  "top20_order": ""
+ },
+ {
+  "area": "Chittora",
+  "pins": "303904",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Chittora Renwal",
+  "pins": "303904",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Chokhi Dhani",
+  "pins": "302029",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "South",
+  "top20_order": ""
+ },
+ {
+  "area": "Chomu",
+  "pins": "303702",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Outskirts",
+  "top20_order": ""
+ },
+ {
+  "area": "Chonp",
+  "pins": "303805",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Choru",
+  "pins": "303005",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Collectorate",
+  "pins": "302016",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Collectorate S.O",
+  "pins": "302016",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Crpf Campus Lalwas",
+  "pins": "302027",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Dabach",
+  "pins": "303006",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Dabla Kalan",
+  "pins": "303904",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Dadi Ka Phatak",
+  "pins": "302012",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "North-West",
+  "top20_order": ""
+ },
+ {
+  "area": "Dadiya",
+  "pins": "303905",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Danau Kalan",
+  "pins": "303302",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Dangaarwara",
+  "pins": "303001",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Dantala Meena",
+  "pins": "303120",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Dantil",
+  "pins": "303001 / 303107",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Dantli",
+  "pins": "303012",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Dantri",
+  "pins": "303008",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Daulatpura",
+  "pins": "303805",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Dayarampura",
+  "pins": "303012",
+  "pin_source": "Village directory",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Dehar Ka Balaji",
+  "pins": "302039",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Dehmi Kalan",
+  "pins": "303007",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Delhi Road",
+  "pins": "302002",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "North",
+  "top20_order": ""
+ },
+ {
+  "area": "Deogaon",
+  "pins": "303301",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Deogudha",
+  "pins": "303701",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Deota",
+  "pins": "303105",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Dev Ka Harwada",
+  "pins": "303104",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Dev Nagar",
+  "pins": "302018",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Deva Ka Bas",
+  "pins": "303602",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Devan",
+  "pins": "303103",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Devipura",
+  "pins": "303103",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Dhamana",
+  "pins": "303009",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Dhand",
+  "pins": "302028",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Dhandholi",
+  "pins": "303008",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Dhani Boraj",
+  "pins": "303328",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Dhankya",
+  "pins": "302012 / 302041",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Dhanota",
+  "pins": "303804",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Dharampura",
+  "pins": "303305",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Dhawas",
+  "pins": "302034",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "West",
+  "top20_order": ""
+ },
+ {
+  "area": "Dheendha",
+  "pins": "303328",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Dhoblai",
+  "pins": "303712",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Dhodsar",
+  "pins": "303712",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Dhola",
+  "pins": "303120",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Dhola Ka Bas",
+  "pins": "303801",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Dholai",
+  "pins": "302020",
+  "pin_source": "Houssed",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Dholi",
+  "pins": "303806",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Dhula",
+  "pins": "303305",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Didawata",
+  "pins": "303006",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Doctors Colony",
+  "pins": "",
+  "pin_source": "none - user types PIN",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Doodhali",
+  "pins": "303301",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Doongri",
+  "pins": "",
+  "pin_source": "none - user types PIN",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Doongri Khurd",
+  "pins": "303603",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Doongrikalan",
+  "pins": "303603",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Dosara",
+  "pins": "303006",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Dudu",
+  "pins": "303008",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Outskirts",
+  "top20_order": ""
+ },
+ {
+  "area": "Durjania Was",
+  "pins": "303706",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Dwarikapura",
+  "pins": "303107",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Dwarikapuri",
+  "pins": "302016",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Etwa Bhopji",
+  "pins": "303804",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Faliawas",
+  "pins": "303012",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Fatehpura Khurd",
+  "pins": "303106",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Footalo",
+  "pins": "303001",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Gadota",
+  "pins": "303007",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Gagardoo",
+  "pins": "303008",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Galta Gate",
+  "pins": "302003",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "Walled City",
+  "top20_order": ""
+ },
+ {
+  "area": "Gandhi Nagar S.O",
+  "pins": "302015",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Gandhi Path",
+  "pins": "302021",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "West",
+  "top20_order": ""
+ },
+ {
+  "area": "Ganga Jamuna Petrol Pump",
+  "pins": "",
+  "pin_source": "none - user types PIN",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Gangori Bazar",
+  "pins": "302001",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Gangoti Kalan",
+  "pins": "303009",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Garh",
+  "pins": "303302",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Garwasi",
+  "pins": "303901",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Gathwadi",
+  "pins": "303120",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Gayatri Nagar",
+  "pins": "302018",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Gehlota",
+  "pins": "303008",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Ghasipura",
+  "pins": "303103",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Ghat Darwaza",
+  "pins": "302003",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Ghat Gate",
+  "pins": "302003",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "Walled City",
+  "top20_order": ""
+ },
+ {
+  "area": "Ghati Karolan",
+  "pins": "",
+  "pin_source": "none - user types PIN",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Ghatiyali",
+  "pins": "303005",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Gidhani",
+  "pins": "303348",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Girdharipura",
+  "pins": "303012",
+  "pin_source": "Village directory",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Gohandi",
+  "pins": "303904",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Gokulpura",
+  "pins": "302012",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Goner Road",
+  "pins": "302031",
+  "pin_source": "VASSGO list",
+  "aliases": "Goner",
+  "zone": "East",
+  "top20_order": ""
+ },
+ {
+  "area": "Gonera",
+  "pins": "303108",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Gopalbari",
+  "pins": "302001",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "Central",
+  "top20_order": ""
+ },
+ {
+  "area": "Gopalpura",
+  "pins": "302018",
+  "pin_source": "VASSGO list",
+  "aliases": "Gopalpura Bypass; Gopalpura Mode",
+  "zone": "South",
+  "top20_order": ""
+ },
+ {
+  "area": "Goverdhanpura",
+  "pins": "303108",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Govind Nagar",
+  "pins": "302002",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "East",
+  "top20_order": ""
+ },
+ {
+  "area": "Govind Nagar S.O",
+  "pins": "302002",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Govindgarh",
+  "pins": "303712",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Outskirts",
+  "top20_order": ""
+ },
+ {
+  "area": "Govindgarh So Jaipur",
+  "pins": "303712",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Govindpura",
+  "pins": "302012",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "North-West",
+  "top20_order": ""
+ },
+ {
+  "area": "Govindpura Baseri",
+  "pins": "303803",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Govindpuri",
+  "pins": "302019",
+  "pin_source": "Housing.com",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Greater Vidhyadhar Nagar",
+  "pins": "",
+  "pin_source": "none - user types PIN",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Gudha Bersal",
+  "pins": "303338",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Gudhaliya",
+  "pins": "303602",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Gujar Ki Thadi",
+  "pins": "302019",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Gulab Bari",
+  "pins": "303806",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Habaspura",
+  "pins": "303604",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Hadota",
+  "pins": "303702",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Haldiyon Ka Rasta",
+  "pins": "302003",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Hansmahal",
+  "pins": "303305",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Hanuman Nagar",
+  "pins": "302021",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Hanutia",
+  "pins": "303601",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Hanutpura",
+  "pins": "303601",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Harmada",
+  "pins": "302013",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "North",
+  "top20_order": ""
+ },
+ {
+  "area": "Harsoli",
+  "pins": "303008 / 303603",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Harsulia",
+  "pins": "303904",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Hasanpura",
+  "pins": "302006",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "West",
+  "top20_order": ""
+ },
+ {
+  "area": "Hasteda",
+  "pins": "303712",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Hathnoda",
+  "pins": "303807",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Hathoj",
+  "pins": "302012",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Hathroi",
+  "pins": "",
+  "pin_source": "none - user types PIN",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Heerapura",
+  "pins": "302021",
+  "pin_source": "India Post",
+  "aliases": "Hirapura",
+  "zone": "West",
+  "top20_order": ""
+ },
+ {
+  "area": "Heerawala",
+  "pins": "302027",
+  "pin_source": "Village directory",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "High Court",
+  "pins": "302005",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "High Court S.O",
+  "pins": "302005",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Himmat Nagar",
+  "pins": "302018",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Hingonia",
+  "pins": "303124 / 303328",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Hirnoda",
+  "pins": "303338",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Indergarh",
+  "pins": "302027",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Indira Bazar",
+  "pins": "302001",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Indra Bazar",
+  "pins": "302001",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Industrial Area Jhotwara",
+  "pins": "302012",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Industrial Estate",
+  "pins": "302006",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Israwala",
+  "pins": "303805",
+  "pin_source": "Village directory",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Itawa",
+  "pins": "303602",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Jahota",
+  "pins": "303701",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Jaichandpura",
+  "pins": "303120",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Jaipur R.S.",
+  "pins": "302006",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Jairampura",
+  "pins": "303701",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Jaisinghpura",
+  "pins": "302027",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "North",
+  "top20_order": ""
+ },
+ {
+  "area": "Jaisinghpura Bas",
+  "pins": "302026",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Jaisinghpura Khor",
+  "pins": "302027",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "North",
+  "top20_order": ""
+ },
+ {
+  "area": "Jaisinghpura Khore",
+  "pins": "302036",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Jaitpura I A",
+  "pins": "303704",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Jaitpura Khinchi",
+  "pins": "303002",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Jaje Kalan",
+  "pins": "303103",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Jal Mahal",
+  "pins": "302002",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "North",
+  "top20_order": ""
+ },
+ {
+  "area": "Jalsu",
+  "pins": "303701",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Jalupura",
+  "pins": "302006",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Jamdoli",
+  "pins": "302031",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "East",
+  "top20_order": ""
+ },
+ {
+  "area": "Jamwa Ramgarh",
+  "pins": "303109",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Outskirts",
+  "top20_order": ""
+ },
+ {
+  "area": "Janta Colony",
+  "pins": "302004",
+  "pin_source": "India Post",
+  "aliases": "Janata Colony",
+  "zone": "East",
+  "top20_order": ""
+ },
+ {
+  "area": "Jaswant Nagar",
+  "pins": "",
+  "pin_source": "none - user types PIN",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Jatanwali",
+  "pins": "303806",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Jatwara",
+  "pins": "303305",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Jawahar Circle",
+  "pins": "302017",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Jawahar Lal Nehru Marg",
+  "pins": "302017",
+  "pin_source": "VASSGO list",
+  "aliases": "JLN Marg",
+  "zone": "South",
+  "top20_order": ""
+ },
+ {
+  "area": "Jawanpura",
+  "pins": "303119",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Jeetawal",
+  "pins": "303012",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Jhag",
+  "pins": "303009",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Jhajwar",
+  "pins": "303305",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Jhalana Doongri",
+  "pins": "302004",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Jhapda Kalan",
+  "pins": "303908",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Jhar",
+  "pins": "303305",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Jhardla",
+  "pins": "303006",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Jharna",
+  "pins": "303007",
+  "pin_source": "Village directory",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Jhotwara Industrial Area",
+  "pins": "302012",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Jobner",
+  "pins": "303328",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Jodhpura",
+  "pins": "303107",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Jodhula",
+  "pins": "303003",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Johari Bazar",
+  "pins": "302003",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "Walled City",
+  "top20_order": ""
+ },
+ {
+  "area": "Jorpura",
+  "pins": "303328",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Jorpura Sundariawas",
+  "pins": "303124 / 303328",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Jyoti Nagar",
+  "pins": "302005",
+  "pin_source": "VASSGO list",
+  "aliases": "Jyothi Nagar",
+  "zone": "South",
+  "top20_order": ""
+ },
+ {
+  "area": "Kacholiya",
+  "pins": "303301",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Kachroda",
+  "pins": "303338",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Kadera",
+  "pins": "303901",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Kairodi",
+  "pins": "303110",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Kaladera",
+  "pins": "303801",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Kalakh",
+  "pins": "303124 / 303328",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Kali Pahadi",
+  "pins": "303002",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Kalwad",
+  "pins": "303706",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Kalwar",
+  "pins": "303706",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "Outskirts",
+  "top20_order": ""
+ },
+ {
+  "area": "Kalwar Road",
+  "pins": "302012",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "West",
+  "top20_order": ""
+ },
+ {
+  "area": "Kalwara",
+  "pins": "302037",
+  "pin_source": "Village directory",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Kalyanpura",
+  "pins": "303108 / 303503",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Kalyanpura Kalan",
+  "pins": "303105",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Kalyanpuri Colony",
+  "pins": "",
+  "pin_source": "none - user types PIN",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Kamla Nehru Nagar",
+  "pins": "302021",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "West",
+  "top20_order": ""
+ },
+ {
+  "area": "Kanak Vihar",
+  "pins": "302026",
+  "pin_source": "Houssed",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Kanakpura",
+  "pins": "302034",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "West",
+  "top20_order": ""
+ },
+ {
+  "area": "Kanarpura",
+  "pins": "303801",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Kanipura",
+  "pins": "303701",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Kanota",
+  "pins": "303012",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "East",
+  "top20_order": ""
+ },
+ {
+  "area": "Kansel",
+  "pins": "303009",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Kansli",
+  "pins": "303108",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Kant",
+  "pins": "303002 / 303103",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Kanti Nagar",
+  "pins": "302016",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "North",
+  "top20_order": ""
+ },
+ {
+  "area": "Kanwar Nagar",
+  "pins": "",
+  "pin_source": "none - user types PIN",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Kanwarpura",
+  "pins": "303120",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Kapriyawas Kalan",
+  "pins": "303706",
+  "pin_source": "Village directory",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Karangarh",
+  "pins": "303302",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Karansar",
+  "pins": "303123 / 303603",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Kareda Khurd",
+  "pins": "303901",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Kariri",
+  "pins": "303803",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Karni Vihar",
+  "pins": "302006",
+  "pin_source": "Housing.com",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Karolan Ka Barh",
+  "pins": "302017 / 303905",
+  "pin_source": "Houssed + Housing.com",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Karoli",
+  "pins": "303110",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Kartarpura",
+  "pins": "302006",
+  "pin_source": "VASSGO list",
+  "aliases": "Kartarpur",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Kashipura",
+  "pins": "303908",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Katewa Nagar",
+  "pins": "302019",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Kazipura",
+  "pins": "303604",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Keshar Vihar",
+  "pins": "302017",
+  "pin_source": "Housing.com",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Keshwana",
+  "pins": "303108",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Khadi Bagh",
+  "pins": "303702",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Khajalpura",
+  "pins": "303903",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Khandel",
+  "pins": "303604",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Kharab",
+  "pins": "303105",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Kharkara",
+  "pins": "303109",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Khatipura",
+  "pins": "302012",
+  "pin_source": "India Post",
+  "aliases": "Khatipura Road",
+  "zone": "West",
+  "top20_order": ""
+ },
+ {
+  "area": "Khawa",
+  "pins": "303109",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Khedi Milk",
+  "pins": "303603",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Khejroli",
+  "pins": "303803",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Khelana",
+  "pins": "303106",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Khera Raniwas",
+  "pins": "303908",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Khijuria Brahmin",
+  "pins": "303903",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Khirni Phatak",
+  "pins": "302012",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Khora Bisal",
+  "pins": "302012",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Khora Lad Khani",
+  "pins": "303120",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Khora Meena",
+  "pins": "302028",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Khore Shyamdas",
+  "pins": "303704",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Khori",
+  "pins": "303103",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Khudiyala",
+  "pins": "303008",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Kishangarh Renwal",
+  "pins": "303603",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Outskirts",
+  "top20_order": ""
+ },
+ {
+  "area": "Kishanpole Bazar",
+  "pins": "302002",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Kishanpura",
+  "pins": "302012 / 303602",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Kishorpura",
+  "pins": "303005",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Kodi",
+  "pins": "303328",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Kookas",
+  "pins": "302028 / 302038",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Korsina",
+  "pins": "303604",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Kothoon",
+  "pins": "303901",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Kotkhawada",
+  "pins": "303908",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Kotputli",
+  "pins": "303108",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Outskirts",
+  "top20_order": ""
+ },
+ {
+  "area": "Kotra",
+  "pins": "",
+  "pin_source": "none - user types PIN",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Krishi Upaj Mandi",
+  "pins": "302003",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Krishna Mandir",
+  "pins": "302004",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Kudli",
+  "pins": "303005",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Kujota",
+  "pins": "303108",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Kukas",
+  "pins": "302028",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "North",
+  "top20_order": ""
+ },
+ {
+  "area": "Kumariawas",
+  "pins": "303903",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Kunthada Khurd",
+  "pins": "303012",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Kuthada",
+  "pins": "303102",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Labana",
+  "pins": "303002",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Ladana",
+  "pins": "303005",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Ladera",
+  "pins": "303008",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Lakhana",
+  "pins": "302029",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Lakher",
+  "pins": "303104",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Lal Kothi",
+  "pins": "302015",
+  "pin_source": "VASSGO list",
+  "aliases": "LalKothi; Lalkothi; Sahakar Marg",
+  "zone": "South",
+  "top20_order": ""
+ },
+ {
+  "area": "Lalarpura",
+  "pins": "302034",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "West",
+  "top20_order": ""
+ },
+ {
+  "area": "Lalasar",
+  "pins": "303603",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Lalgarh",
+  "pins": "303301",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Lalwas",
+  "pins": "303109",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Langareeyawas",
+  "pins": "302027",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Langariyawas",
+  "pins": "302027",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Lasadiya",
+  "pins": "303005",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Legislative Assembly",
+  "pins": "302005",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Let Ka Bas",
+  "pins": "303103",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Loharwada",
+  "pins": "303807",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Luhakna Khurd",
+  "pins": "303119",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Luniawas",
+  "pins": "302031 / 303602",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "M.I. Road",
+  "pins": "302001",
+  "pin_source": "India Post",
+  "aliases": "MI Road",
+  "zone": "Central",
+  "top20_order": ""
+ },
+ {
+  "area": "Machwa",
+  "pins": "303706",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Madhorajpura",
+  "pins": "303006",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Madhyam Marg",
+  "pins": "302020",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "South-West",
+  "top20_order": ""
+ },
+ {
+  "area": "Mahadeopura",
+  "pins": "303302",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Mahangi",
+  "pins": "303109",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Mahapura",
+  "pins": "302026",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "West",
+  "top20_order": ""
+ },
+ {
+  "area": "Mahar Kalan",
+  "pins": "303806",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Mahar Khurd",
+  "pins": "303806",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Mahaveer Nagar",
+  "pins": "302018",
+  "pin_source": "VASSGO list",
+  "aliases": "Mahavir Nagar",
+  "zone": "South",
+  "top20_order": ""
+ },
+ {
+  "area": "Mahesh Nagar",
+  "pins": "302015",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Mahindra World City",
+  "pins": "302037",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Mahindra World City S.O",
+  "pins": "302037",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Mahlan",
+  "pins": "303007",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Malikpur",
+  "pins": "303712",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Malpuria",
+  "pins": "303901",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Malviya Nagar S.O",
+  "pins": "302017",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Malviya Nagar Sector 11,12",
+  "pins": "302017",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Malyawas",
+  "pins": "303338",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Mamana",
+  "pins": "303348",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Manda Bhim Singh",
+  "pins": "303604",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Manda Bhinda",
+  "pins": "303712",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Mandawari",
+  "pins": "303005",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Mandha",
+  "pins": "303110",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Mandi",
+  "pins": "303005",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Mandlia Meda",
+  "pins": "303901",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Mandore",
+  "pins": "303009",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Mangarh Khokhawala",
+  "pins": "303012",
+  "pin_source": "Village directory",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Manoharpur",
+  "pins": "303104",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Manoharpur So Jaipur",
+  "pins": "303104",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Manoharpura",
+  "pins": "303301",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Manota",
+  "pins": "303109",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Manpura Machedi",
+  "pins": "303805",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Mansar Khedi",
+  "pins": "303301",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Mansarovar Extension",
+  "pins": "302020",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "South-West",
+  "top20_order": ""
+ },
+ {
+  "area": "Markhi",
+  "pins": "303601",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Marudhar Nagar",
+  "pins": "",
+  "pin_source": "none - user types PIN",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Maruti Nagar",
+  "pins": "",
+  "pin_source": "none - user types PIN",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Marwa",
+  "pins": "303348",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Mathasula",
+  "pins": "303109",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Mauzamabad",
+  "pins": "303805",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "Outskirts",
+  "top20_order": ""
+ },
+ {
+  "area": "Med",
+  "pins": "303003",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Meena Wala",
+  "pins": "302012",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Mehandwas",
+  "pins": "303005",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Milap Nagar",
+  "pins": "302018",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Model Town",
+  "pins": "302017",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Mohabatpura",
+  "pins": "303904",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Mohanpura",
+  "pins": "302029",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "South",
+  "top20_order": ""
+ },
+ {
+  "area": "Mokhampura",
+  "pins": "303604",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Molaheda",
+  "pins": "303108",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Mondha",
+  "pins": "",
+  "pin_source": "none - user types PIN",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Mordha",
+  "pins": "303108",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Morija",
+  "pins": "303805",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Moti Doongari Road",
+  "pins": "302004",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Moti Doongri",
+  "pins": "302004",
+  "pin_source": "VASSGO list",
+  "aliases": "Moti Dungri",
+  "zone": "East",
+  "top20_order": ""
+ },
+ {
+  "area": "Moti Nagar",
+  "pins": "302021",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Mozmabad",
+  "pins": "303009",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Mrec Jaipur",
+  "pins": "302017",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Muhana",
+  "pins": "302029",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "South",
+  "top20_order": ""
+ },
+ {
+  "area": "Mukandpura",
+  "pins": "302026",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Muktanand Nagar",
+  "pins": "302018",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Mundia Rampura",
+  "pins": "302012 / 302041",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Mundiagaarh",
+  "pins": "303603",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Mundiya Ramsar",
+  "pins": "302012",
+  "pin_source": "Village directory",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Mundota",
+  "pins": "303706",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Mundoti",
+  "pins": "303328",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Murlipura",
+  "pins": "302039",
+  "pin_source": "India Post",
+  "aliases": "Murlipura Scheme",
+  "zone": "North",
+  "top20_order": ""
+ },
+ {
+  "area": "N.C.R.Building",
+  "pins": "302005",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Nabhawala",
+  "pins": "303507",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Nanan",
+  "pins": "303008",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Nandpuri",
+  "pins": "302019",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "West",
+  "top20_order": ""
+ },
+ {
+  "area": "Nangal Bharda",
+  "pins": "303807",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Nangal Govind",
+  "pins": "303602",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Nangal Jaisabohara",
+  "pins": "302040",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Nangal Koju",
+  "pins": "303804",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Nangal Ladi",
+  "pins": "303701",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Nangal Panditpura",
+  "pins": "303108",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Nangal Purohitan",
+  "pins": "302013",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Nangal Soosawatan",
+  "pins": "302028",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Nangal Turkan",
+  "pins": "303712",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Naradpura",
+  "pins": "303701",
+  "pin_source": "Village directory",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Naraina",
+  "pins": "303348",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Narayan Vihar",
+  "pins": "302020",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "South-West",
+  "top20_order": ""
+ },
+ {
+  "area": "Nareda",
+  "pins": "303105",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Narera",
+  "pins": "303005",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Nari Ka Bas",
+  "pins": "",
+  "pin_source": "none - user types PIN",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Narsinghpura",
+  "pins": "302026",
+  "pin_source": "Village directory",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Natata",
+  "pins": "302028",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Nathawala",
+  "pins": "303103",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Naupura",
+  "pins": "303801",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Naurangpura",
+  "pins": "303003",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Nawalpura",
+  "pins": "303104",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Naya Bas",
+  "pins": "303806",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Nayan",
+  "pins": "303601",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Nayla",
+  "pins": "303012",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Neemera",
+  "pins": "302012",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Neendar",
+  "pins": "302013",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Neendar Banar",
+  "pins": "302012",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Nehru Nagar",
+  "pins": "302016",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Neota",
+  "pins": "302029",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "New Colony",
+  "pins": "302001",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "New Sanganer Road",
+  "pins": "302019",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "West",
+  "top20_order": ""
+ },
+ {
+  "area": "Newar",
+  "pins": "303305",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Nimera",
+  "pins": "303005",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Nimodiya",
+  "pins": "303901",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Nims University",
+  "pins": "303121",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Nindar",
+  "pins": "302013",
+  "pin_source": "Wikipedia",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Nirman Nagar",
+  "pins": "302019",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "West",
+  "top20_order": ""
+ },
+ {
+  "area": "Nithara",
+  "pins": "303103",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Niwana",
+  "pins": "303804",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Niwaroo",
+  "pins": "302012",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Niwaru Road",
+  "pins": "302012",
+  "pin_source": "VASSGO list",
+  "aliases": "Niwaru",
+  "zone": "North-West",
+  "top20_order": ""
+ },
+ {
+  "area": "Officers Campus Colony",
+  "pins": "302012",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Omaxe City",
+  "pins": "",
+  "pin_source": "none - user types PIN",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "P.W.D.Office",
+  "pins": "302006",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Pachala",
+  "pins": "303005",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Pachar",
+  "pins": "303706",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Padampura",
+  "pins": "",
+  "pin_source": "none - user types PIN",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Padasoli",
+  "pins": "303008 / 303305",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Pahandia",
+  "pins": "303904",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Palawalan Jatan",
+  "pins": "303301",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Paldi",
+  "pins": "303003",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Paldi Meena",
+  "pins": "302031",
+  "pin_source": "Housing.com",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Panchudala",
+  "pins": "303110",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Panchyawala",
+  "pins": "302034",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "West",
+  "top20_order": ""
+ },
+ {
+  "area": "Panditpura",
+  "pins": "303106",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Panipech",
+  "pins": "302016",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Paniyala",
+  "pins": "303108",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Panwalia",
+  "pins": "303904",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Paota",
+  "pins": "303106",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Outskirts",
+  "top20_order": ""
+ },
+ {
+  "area": "Paotajaipur",
+  "pins": "303106",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Papad",
+  "pins": "303012",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Papri",
+  "pins": "303102",
+  "pin_source": "Village directory",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Parwan",
+  "pins": "303005",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Pathredi",
+  "pins": "303107",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Patrakar Colony",
+  "pins": "302020",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "South-West",
+  "top20_order": ""
+ },
+ {
+  "area": "Pawana",
+  "pins": "303108",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Peepla",
+  "pins": "303904",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Phagi",
+  "pins": "303005",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Outskirts",
+  "top20_order": ""
+ },
+ {
+  "area": "Phulera",
+  "pins": "303338",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Outskirts",
+  "top20_order": ""
+ },
+ {
+  "area": "Phulera Bazar",
+  "pins": "303338",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Pragpura",
+  "pins": "303107",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Pratap Nagar Housing Board",
+  "pins": "302033",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Pratap Nagar Sector 11",
+  "pins": "302033",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Pratapura",
+  "pins": "303801",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Prithviraj Nagar",
+  "pins": "302034",
+  "pin_source": "Housing.com",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Punana",
+  "pins": "303701",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Purani Basti",
+  "pins": "302001",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Purani Basti S.O",
+  "pins": "302001",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Purani Chungi",
+  "pins": "",
+  "pin_source": "none - user types PIN",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Purshottampura",
+  "pins": "303105",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Queens Road",
+  "pins": "302021",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "West",
+  "top20_order": ""
+ },
+ {
+  "area": "Radahkishanpura",
+  "pins": "303701",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Radawas",
+  "pins": "303601",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Radoli",
+  "pins": "303908",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Raghunathpura",
+  "pins": "303107 / 303701",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Rahori",
+  "pins": "302027",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Raikaranpura",
+  "pins": "303105",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Raipur",
+  "pins": "303001",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Raisar",
+  "pins": "303109",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Raithal",
+  "pins": "303801",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Raj Bhawan",
+  "pins": "302006",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Raj Bhawan S.O",
+  "pins": "302006",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Raja Park Colony",
+  "pins": "302004",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Rajasthan Secretariate",
+  "pins": "302005",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Rajasthan State Hotel",
+  "pins": "302001",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Rajasthan University",
+  "pins": "302004",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Rajnauta",
+  "pins": "303110",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Rajpura",
+  "pins": "303305",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Rajpurawas Tala",
+  "pins": "303002",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Ram Nagar",
+  "pins": "303908",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Rambura Dabari",
+  "pins": "303704",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Ramganj",
+  "pins": "302003",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "Walled City",
+  "top20_order": ""
+ },
+ {
+  "area": "Ramganj Bazar",
+  "pins": "302003",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Ramjipura",
+  "pins": "303603",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Ramnagariya",
+  "pins": "302017",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "South-East",
+  "top20_order": ""
+ },
+ {
+  "area": "Rampura",
+  "pins": "303103 / 303106",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Rampura Roopa",
+  "pins": "302015",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Rampura Unti",
+  "pins": "303007",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Ramsinghpura",
+  "pins": "303108",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Raopura",
+  "pins": "303804",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Rasili",
+  "pins": "303008",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Rehlana",
+  "pins": "303008",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Renwal",
+  "pins": "303603",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Outskirts",
+  "top20_order": ""
+ },
+ {
+  "area": "Renwal Manji",
+  "pins": "303904",
+  "pin_source": "Village directory",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Ridhi Sidhi Circle",
+  "pins": "302018",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Ridhi Sidhi Nagar",
+  "pins": "",
+  "pin_source": "none - user types PIN",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "RIICO Industrial Area",
+  "pins": "302022 / 302013 / 302012",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Road No-5 Vkia",
+  "pins": "302013",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Rohini Nagar",
+  "pins": "",
+  "pin_source": "none - user types PIN",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Rojda",
+  "pins": "302012",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Rojdi",
+  "pins": "303338",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Roop Vihar Colony",
+  "pins": "",
+  "pin_source": "none - user types PIN",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Roop Was",
+  "pins": "302027",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Roopa Hedi Kalan",
+  "pins": "303908",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Roopahedi Khurd",
+  "pins": "303908",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Rundal",
+  "pins": "303805",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "S.D.M.Hospitial",
+  "pins": "302015",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "S.F.S.Mansarovar",
+  "pins": "302020",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "S.M.S.Hospital",
+  "pins": "302004",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Sachivalay Nagar",
+  "pins": "",
+  "pin_source": "none - user types PIN",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Saipura",
+  "pins": "302027",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Saiwad",
+  "pins": "303103",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Saiwar",
+  "pins": "302027",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Sakhoon",
+  "pins": "303008",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Sali",
+  "pins": "303008",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Salt Colony",
+  "pins": "303604",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Sambhar",
+  "pins": "303604",
+  "pin_source": "VASSGO list",
+  "aliases": "Sambhar Lake",
+  "zone": "Outskirts",
+  "top20_order": ""
+ },
+ {
+  "area": "Sambharia",
+  "pins": "303903",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Samod",
+  "pins": "303806",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Samred Kalan",
+  "pins": "303109",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Sandarsar",
+  "pins": "303801",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Sanganer",
+  "pins": "302029",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "South",
+  "top20_order": ""
+ },
+ {
+  "area": "Sanganer Bazar",
+  "pins": "302029",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Sangram Colony",
+  "pins": "302001",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Sangteda",
+  "pins": "303108",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Sanjay Nagar",
+  "pins": "302016",
+  "pin_source": "Housing.com (Sanjay Nagar, Shastri Nagar)",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Sankotra",
+  "pins": "303001",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Sanwali",
+  "pins": "303009",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Sanwalia",
+  "pins": "303901",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Sanwarda",
+  "pins": "303348",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Saraswati Nagar",
+  "pins": "302017",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Sarna Doongar",
+  "pins": "302012",
+  "pin_source": "Village directory",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Sarund",
+  "pins": "303105",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Sawai Madhosinghpura",
+  "pins": "303901",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Sawarda",
+  "pins": "303348",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Sethi Colony",
+  "pins": "302004",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "East",
+  "top20_order": ""
+ },
+ {
+  "area": "Sevapura",
+  "pins": "303805",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Sewa",
+  "pins": "303008",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Sewapura",
+  "pins": "303805",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Shaakar Khawda",
+  "pins": "303901",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Shahpura",
+  "pins": "303103",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Outskirts",
+  "top20_order": ""
+ },
+ {
+  "area": "Shankar Nagar",
+  "pins": "",
+  "pin_source": "none - user types PIN",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Shanti Nagar",
+  "pins": "302018",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "South",
+  "top20_order": ""
+ },
+ {
+  "area": "Shardulpura",
+  "pins": "303338",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Shastri Nagar",
+  "pins": "302016",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "North",
+  "top20_order": ""
+ },
+ {
+  "area": "Shekhawat Colony",
+  "pins": "",
+  "pin_source": "none - user types PIN",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Shikarpura",
+  "pins": "",
+  "pin_source": "none - user types PIN",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Shipra Path",
+  "pins": "302020",
+  "pin_source": "VASSGO list",
+  "aliases": "Shiprapath",
+  "zone": "South-West",
+  "top20_order": ""
+ },
+ {
+  "area": "Shiv Nagar",
+  "pins": "302019",
+  "pin_source": "ghar.tv",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Shivdaspura",
+  "pins": "303903",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "South",
+  "top20_order": ""
+ },
+ {
+  "area": "Shivsinghpura",
+  "pins": "303806",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Shri Gopal Nagar",
+  "pins": "",
+  "pin_source": "none - user types PIN",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Shri Ram Ki Nangal",
+  "pins": "302022",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Shyam Nagar S.O",
+  "pins": "302019",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Siddharth Nagar",
+  "pins": "302017",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Sikar Road",
+  "pins": "302013",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "North",
+  "top20_order": ""
+ },
+ {
+  "area": "Silki Doongari",
+  "pins": "303901",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Sindhi Camp",
+  "pins": "302001",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "Central",
+  "top20_order": ""
+ },
+ {
+  "area": "Sindhi Colony",
+  "pins": "302016",
+  "pin_source": "Housing.com",
+  "aliases": "",
+  "zone": "North",
+  "top20_order": ""
+ },
+ {
+  "area": "Singot Kalan",
+  "pins": "303803",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Singot Khurd",
+  "pins": "303803",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Sinodia",
+  "pins": "303008",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Sinodiya",
+  "pins": "303328",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Sinwar",
+  "pins": "302012",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Sirohi",
+  "pins": "303104",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Sirohi Kalan",
+  "pins": "303008",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Sirsali",
+  "pins": "303702",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Sirsi",
+  "pins": "302012 / 302045",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Sirsi Road",
+  "pins": "302034",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "West",
+  "top20_order": ""
+ },
+ {
+  "area": "Sitabari",
+  "pins": "",
+  "pin_source": "none - user types PIN",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Sitapura",
+  "pins": "302022",
+  "pin_source": "VASSGO list",
+  "aliases": "Sitapura Industrial Area",
+  "zone": "South-East",
+  "top20_order": ""
+ },
+ {
+  "area": "Sothana",
+  "pins": "303102",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Srirampura",
+  "pins": "303348",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Station Road",
+  "pins": "302006",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Central",
+  "top20_order": ""
+ },
+ {
+  "area": "Station Road S.O",
+  "pins": "302006",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Subhash Nagar",
+  "pins": "302016",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "North",
+  "top20_order": ""
+ },
+ {
+  "area": "Suderpura Dhadha",
+  "pins": "303107",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Sujatnagar",
+  "pins": "303107",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Suklawas",
+  "pins": "303105",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Sumel",
+  "pins": "302031",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Sunderpura",
+  "pins": "303108",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Surajpol",
+  "pins": "302003",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "Walled City",
+  "top20_order": ""
+ },
+ {
+  "area": "Surajpol Bazar",
+  "pins": "302003",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Surana",
+  "pins": "303120",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Surmalikpur",
+  "pins": "303603",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Surya Nagar",
+  "pins": "",
+  "pin_source": "none - user types PIN",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Sushilpura",
+  "pins": "302006",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Swej Farm",
+  "pins": "302019",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "West",
+  "top20_order": ""
+ },
+ {
+  "area": "Tagore Nagar",
+  "pins": "302021",
+  "pin_source": "Houssed",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Tala",
+  "pins": "303120",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Talba Bihajar",
+  "pins": "303003",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Tamariya",
+  "pins": "303901",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Tankarda",
+  "pins": "303702",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Tara Ki Kooth",
+  "pins": "",
+  "pin_source": "none - user types PIN",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Taskola",
+  "pins": "303106",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Teetaria",
+  "pins": "303903",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Teja Ka Bas",
+  "pins": "303338",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Teori",
+  "pins": "303003",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Thali",
+  "pins": "303001 / 303901",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Theekariya Gujran",
+  "pins": "303908",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Theekariya Meena",
+  "pins": "303908",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Thikariya",
+  "pins": "302026 / 303106",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Tholai",
+  "pins": "303001",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Thoomli Ka Bas",
+  "pins": "303901",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Tigaria",
+  "pins": "303804",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Tilak Nagar S.O",
+  "pins": "302004",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Tilawala",
+  "pins": "",
+  "pin_source": "none - user types PIN",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Toda Bhata",
+  "pins": "303301",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Toda Meena",
+  "pins": "302028",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Todi",
+  "pins": "302013",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "North",
+  "top20_order": ""
+ },
+ {
+  "area": "Tonk Phatak",
+  "pins": "302015",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "South",
+  "top20_order": ""
+ },
+ {
+  "area": "Toonga",
+  "pins": "303302",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Toontoli",
+  "pins": "303903",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Torda Kalan",
+  "pins": "303106",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Training Center Mansarowar",
+  "pins": "302020",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Transport Nagar",
+  "pins": "302003",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "East",
+  "top20_order": ""
+ },
+ {
+  "area": "Tripolia Bazar",
+  "pins": "302002",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Tripolia Chomu",
+  "pins": "303702",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Triveni Nagar",
+  "pins": "302018",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "South",
+  "top20_order": ""
+ },
+ {
+  "area": "Turkyawas",
+  "pins": "303602",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Tyod",
+  "pins": "303604",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Udaipuria",
+  "pins": "303509 / 303807",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Udyog Nagar",
+  "pins": "302012",
+  "pin_source": "Housing.com (Udyog Nagar, Jhotwara)",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Ugariwas",
+  "pins": "303338",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Vardhman Nagar",
+  "pins": "302006",
+  "pin_source": "Housing.com (Vardhman Nagar, Karni Vihar)",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Vasant Vihar",
+  "pins": "",
+  "pin_source": "none - user types PIN",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Vatika",
+  "pins": "303905",
+  "pin_source": "VASSGO list",
+  "aliases": "Watika",
+  "zone": "South",
+  "top20_order": ""
+ },
+ {
+  "area": "Vedaant Gyan Valley",
+  "pins": "303122",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Veelpur",
+  "pins": "303104",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Vidhani",
+  "pins": "303905",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Vidyut Bhawan",
+  "pins": "302005",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ },
+ {
+  "area": "Viratnagar",
+  "pins": "303102",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Outskirts",
+  "top20_order": ""
+ },
+ {
+  "area": "Vishwakarma Industrial Area",
+  "pins": "302013",
+  "pin_source": "India Post",
+  "aliases": "VKI Area; VKIA",
+  "zone": "North",
+  "top20_order": ""
+ },
+ {
+  "area": "Vishwakarma Nagar",
+  "pins": "",
+  "pin_source": "none - user types PIN",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Vivek Vihar",
+  "pins": "302019",
+  "pin_source": "VASSGO list",
+  "aliases": "",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Walled City (Pink City)",
+  "pins": "302002 / 302003",
+  "pin_source": "VASSGO list",
+  "aliases": "Old City; Pink City",
+  "zone": "",
+  "top20_order": ""
+ },
+ {
+  "area": "Yaarlipura",
+  "pins": "303903",
+  "pin_source": "India Post",
+  "aliases": "",
+  "zone": "Jaipur district",
+  "top20_order": ""
+ }
+]

@@ -1,0 +1,1260 @@
+[
+    {
+        "pin":  "302001",
+        "areas":  [
+                      "Ajmeri Gate",
+                      "Ashok Nagar",
+                      "Bhura Tiba",
+                      "C-Scheme",
+                      "C.P.M.G",
+                      "Chandpol",
+                      "Chandpole",
+                      "Gangori Bazar",
+                      "Gopalbari",
+                      "Indira Bazar",
+                      "Indra Bazar",
+                      "M.I. Road",
+                      "New Colony",
+                      "Purani Basti",
+                      "Purani Basti S.O",
+                      "Rajasthan State Hotel",
+                      "Sangram Colony",
+                      "Sindhi Camp"
+                  ],
+        "count":  18
+    },
+    {
+        "pin":  "302002",
+        "areas":  [
+                      "Amer Road",
+                      "Badi Chaupar",
+                      "Brahmpuri",
+                      "Delhi Road",
+                      "Govind Nagar",
+                      "Govind Nagar S.O",
+                      "Jal Mahal",
+                      "Kishanpole Bazar",
+                      "Tripolia Bazar",
+                      "Walled City (Pink City)"
+                  ],
+        "count":  10
+    },
+    {
+        "pin":  "302003",
+        "areas":  [
+                      "Bapu Bazaar",
+                      "Galta Gate",
+                      "Ghat Darwaza",
+                      "Ghat Gate",
+                      "Haldiyon Ka Rasta",
+                      "Johari Bazar",
+                      "Krishi Upaj Mandi",
+                      "Ramganj",
+                      "Ramganj Bazar",
+                      "Surajpol",
+                      "Surajpol Bazar",
+                      "Transport Nagar",
+                      "Walled City (Pink City)"
+                  ],
+        "count":  13
+    },
+    {
+        "pin":  "302004",
+        "areas":  [
+                      "Adarsh Nagar",
+                      "Anand Puri",
+                      "Arjun Lal Sethi Nagar",
+                      "Janta Colony",
+                      "Jawahar Nagar",
+                      "Jhalana Doongri",
+                      "Krishna Mandir",
+                      "Moti Doongari Road",
+                      "Moti Doongri",
+                      "Raja Park",
+                      "Raja Park Colony",
+                      "Rajasthan University",
+                      "S.M.S.Hospital",
+                      "Sethi Colony",
+                      "Tilak Nagar",
+                      "Tilak Nagar S.O"
+                  ],
+        "count":  16
+    },
+    {
+        "pin":  "302005",
+        "areas":  [
+                      "High Court",
+                      "High Court S.O",
+                      "Jyoti Nagar",
+                      "Legislative Assembly",
+                      "N.C.R.Building",
+                      "Rajasthan Secretariate",
+                      "Vidyut Bhawan"
+                  ],
+        "count":  7
+    },
+    {
+        "pin":  "302006",
+        "areas":  [
+                      "Ajmer Road",
+                      "Bais Godam",
+                      "Civil Lines",
+                      "Hasanpura",
+                      "Industrial Estate",
+                      "Jaipur R.S.",
+                      "Jalupura",
+                      "Karni Vihar",
+                      "Kartarpura",
+                      "P.W.D.Office",
+                      "Raj Bhawan",
+                      "Raj Bhawan S.O",
+                      "Sodala",
+                      "Station Road",
+                      "Station Road S.O",
+                      "Sushilpura",
+                      "Vardhman Nagar"
+                  ],
+        "count":  17
+    },
+    {
+        "pin":  "302012",
+        "areas":  [
+                      "Benad Road",
+                      "Bindayaka",
+                      "Boytawala",
+                      "Dadi Ka Phatak",
+                      "Dhankya",
+                      "Gokulpura",
+                      "Govindpura",
+                      "Hathoj",
+                      "Industrial Area Jhotwara",
+                      "Jhotwara",
+                      "Jhotwara Industrial Area",
+                      "Kalwar Road",
+                      "Khatipura",
+                      "Khirni Phatak",
+                      "Khora Bisal",
+                      "Kishanpura",
+                      "Meena Wala",
+                      "Mundia Rampura",
+                      "Mundiya Ramsar",
+                      "Neemera",
+                      "Neendar Banar",
+                      "Niwaroo",
+                      "Niwaru Road",
+                      "Officers Campus Colony",
+                      "RIICO Industrial Area",
+                      "Rojda",
+                      "Sarna Doongar",
+                      "Sinwar",
+                      "Sirsi",
+                      "Udyog Nagar"
+                  ],
+        "count":  30
+    },
+    {
+        "pin":  "302013",
+        "areas":  [
+                      "Akhepura",
+                      "Harmada",
+                      "Nangal Purohitan",
+                      "Neendar",
+                      "Nindar",
+                      "RIICO Industrial Area",
+                      "Road No-5 Vkia",
+                      "Sikar Road",
+                      "Todi",
+                      "Vishwakarma Industrial Area"
+                  ],
+        "count":  10
+    },
+    {
+        "pin":  "302015",
+        "areas":  [
+                      "Arjun Nagar",
+                      "Bajaj Nagar",
+                      "Bajaj Nagar Enclave",
+                      "Bapu Nagar",
+                      "Barkat Nagar",
+                      "Gandhi Nagar",
+                      "Gandhi Nagar S.O",
+                      "Lal Kothi",
+                      "Mahesh Nagar",
+                      "Rampura Roopa",
+                      "S.D.M.Hospitial",
+                      "Tonk Phatak",
+                      "Tonk Road"
+                  ],
+        "count":  13
+    },
+    {
+        "pin":  "302016",
+        "areas":  [
+                      "Bani Park",
+                      "Collectorate",
+                      "Collectorate S.O",
+                      "Dwarikapuri",
+                      "Kanti Nagar",
+                      "Nehru Nagar",
+                      "Panipech",
+                      "Sanjay Nagar",
+                      "Shastri Nagar",
+                      "Sindhi Colony",
+                      "Subhash Nagar"
+                  ],
+        "count":  11
+    },
+    {
+        "pin":  "302017",
+        "areas":  [
+                      "Jagatpura",
+                      "Jawahar Circle",
+                      "Jawahar Lal Nehru Marg",
+                      "Karolan Ka Barh",
+                      "Keshar Vihar",
+                      "Malviya Nagar",
+                      "Malviya Nagar S.O",
+                      "Malviya Nagar Sector 11,12",
+                      "Model Town",
+                      "Mrec Jaipur",
+                      "Ramnagariya",
+                      "Saraswati Nagar",
+                      "Siddharth Nagar"
+                  ],
+        "count":  13
+    },
+    {
+        "pin":  "302018",
+        "areas":  [
+                      "Amer Clark Hotel",
+                      "Dev Nagar",
+                      "Durgapura",
+                      "Gayatri Nagar",
+                      "Gopalpura",
+                      "Himmat Nagar",
+                      "Mahaveer Nagar",
+                      "Milap Nagar",
+                      "Muktanand Nagar",
+                      "Ridhi Sidhi Circle",
+                      "Shanti Nagar",
+                      "Tonk Road",
+                      "Triveni Nagar"
+                  ],
+        "count":  13
+    },
+    {
+        "pin":  "302019",
+        "areas":  [
+                      "Govindpuri",
+                      "Gujar Ki Thadi",
+                      "Katewa Nagar",
+                      "Nandpuri",
+                      "New Sanganer Road",
+                      "Nirman Nagar",
+                      "Shiv Nagar",
+                      "Shyam Nagar",
+                      "Shyam Nagar S.O",
+                      "Sodala",
+                      "Swej Farm",
+                      "Vivek Vihar"
+                  ],
+        "count":  12
+    },
+    {
+        "pin":  "302020",
+        "areas":  [
+                      "Dholai",
+                      "Madhyam Marg",
+                      "Mansarovar",
+                      "Mansarovar Extension",
+                      "Narayan Vihar",
+                      "Patrakar Colony",
+                      "S.F.S.Mansarovar",
+                      "Shipra Path",
+                      "Training Center Mansarowar"
+                  ],
+        "count":  9
+    },
+    {
+        "pin":  "302021",
+        "areas":  [
+                      "Amrapali Circle",
+                      "Bhan Nagar",
+                      "Chitrakoot",
+                      "Gandhi Path",
+                      "Hanuman Nagar",
+                      "Heerapura",
+                      "Kamla Nehru Nagar",
+                      "Moti Nagar",
+                      "Queens Road",
+                      "Tagore Nagar",
+                      "Vaishali Nagar"
+                  ],
+        "count":  11
+    },
+    {
+        "pin":  "302022",
+        "areas":  [
+                      "Bilwa",
+                      "RIICO Industrial Area",
+                      "Shri Ram Ki Nangal",
+                      "Sitapura"
+                  ],
+        "count":  4
+    },
+    {
+        "pin":  "302026",
+        "areas":  [
+                      "Bhambhoria",
+                      "Bhankrota",
+                      "Jaisinghpura Bas",
+                      "Kanak Vihar",
+                      "Mahapura",
+                      "Mukandpura",
+                      "Narsinghpura",
+                      "Thikariya"
+                  ],
+        "count":  8
+    },
+    {
+        "pin":  "302027",
+        "areas":  [
+                      "Crpf Campus Lalwas",
+                      "Heerawala",
+                      "Indergarh",
+                      "Jaisinghpura",
+                      "Jaisinghpura Khor",
+                      "Langareeyawas",
+                      "Langariyawas",
+                      "Rahori",
+                      "Roop Was",
+                      "Saipura",
+                      "Saiwar"
+                  ],
+        "count":  11
+    },
+    {
+        "pin":  "302028",
+        "areas":  [
+                      "Amer",
+                      "Basna",
+                      "Bhanpur Kalan",
+                      "Bilod",
+                      "Dhand",
+                      "Khora Meena",
+                      "Kookas",
+                      "Kukas",
+                      "Nangal Soosawatan",
+                      "Natata",
+                      "Toda Meena"
+                  ],
+        "count":  11
+    },
+    {
+        "pin":  "302029",
+        "areas":  [
+                      "Airport Sanganer",
+                      "Budhsinghpura",
+                      "Chokhi Dhani",
+                      "Lakhana",
+                      "Mohanpura",
+                      "Muhana",
+                      "Neota",
+                      "Sanganer",
+                      "Sanganer Bazar"
+                  ],
+        "count":  9
+    },
+    {
+        "pin":  "302031",
+        "areas":  [
+                      "Agra Road",
+                      "Goner Road",
+                      "Jamdoli",
+                      "Luniawas",
+                      "Paldi Meena",
+                      "Sumel"
+                  ],
+        "count":  6
+    },
+    {
+        "pin":  "302033",
+        "areas":  [
+                      "Pratap Nagar",
+                      "Pratap Nagar Housing Board",
+                      "Pratap Nagar Sector 11"
+                  ],
+        "count":  3
+    },
+    {
+        "pin":  "302034",
+        "areas":  [
+                      "Dhawas",
+                      "Kanakpura",
+                      "Lalarpura",
+                      "Panchyawala",
+                      "Prithviraj Nagar",
+                      "Sirsi Road"
+                  ],
+        "count":  6
+    },
+    {
+        "pin":  "302036",
+        "areas":  "Jaisinghpura Khore",
+        "count":  1
+    },
+    {
+        "pin":  "302037",
+        "areas":  [
+                      "Kalwara",
+                      "Mahindra World City",
+                      "Mahindra World City S.O"
+                  ],
+        "count":  3
+    },
+    {
+        "pin":  "302038",
+        "areas":  "Kookas",
+        "count":  1
+    },
+    {
+        "pin":  "302039",
+        "areas":  [
+                      "Ambabari",
+                      "Dehar Ka Balaji",
+                      "Murlipura",
+                      "Vidhyadhar Nagar"
+                  ],
+        "count":  4
+    },
+    {
+        "pin":  "302040",
+        "areas":  "Nangal Jaisabohara",
+        "count":  1
+    },
+    {
+        "pin":  "302041",
+        "areas":  [
+                      "Dhankya",
+                      "Mundia Rampura"
+                  ],
+        "count":  2
+    },
+    {
+        "pin":  "302042",
+        "areas":  "Bad Ke Balaji",
+        "count":  1
+    },
+    {
+        "pin":  "302043",
+        "areas":  {
+
+                  },
+        "count":  0
+    },
+    {
+        "pin":  "302044",
+        "areas":  {
+
+                  },
+        "count":  0
+    },
+    {
+        "pin":  "302045",
+        "areas":  "Sirsi",
+        "count":  1
+    },
+    {
+        "pin":  "302046",
+        "areas":  "Bhanpur Kalan",
+        "count":  1
+    },
+    {
+        "pin":  "303001",
+        "areas":  [
+                      "Andhi",
+                      "Bhawani",
+                      "Birsana",
+                      "Dangaarwara",
+                      "Dantil",
+                      "Footalo",
+                      "Raipur",
+                      "Sankotra",
+                      "Thali",
+                      "Tholai"
+                  ],
+        "count":  10
+    },
+    {
+        "pin":  "303002",
+        "areas":  [
+                      "Achrol",
+                      "Bhuranpura",
+                      "Jaitpura Khinchi",
+                      "Kali Pahadi",
+                      "Kant",
+                      "Labana",
+                      "Rajpurawas Tala"
+                  ],
+        "count":  7
+    },
+    {
+        "pin":  "303003",
+        "areas":  [
+                      "Bhamod",
+                      "Jodhula",
+                      "Med",
+                      "Naurangpura",
+                      "Paldi",
+                      "Talba Bihajar",
+                      "Teori"
+                  ],
+        "count":  7
+    },
+    {
+        "pin":  "303005",
+        "areas":  [
+                      "Chakwada",
+                      "Choru",
+                      "Ghatiyali",
+                      "Kishorpura",
+                      "Kudli",
+                      "Ladana",
+                      "Lasadiya",
+                      "Mandawari",
+                      "Mandi",
+                      "Mehandwas",
+                      "Narera",
+                      "Nimera",
+                      "Pachala",
+                      "Parwan",
+                      "Phagi"
+                  ],
+        "count":  15
+    },
+    {
+        "pin":  "303006",
+        "areas":  [
+                      "Bichi",
+                      "Chandamakalan",
+                      "Dabach",
+                      "Didawata",
+                      "Dosara",
+                      "Jhardla",
+                      "Madhorajpura"
+                  ],
+        "count":  7
+    },
+    {
+        "pin":  "303007",
+        "areas":  [
+                      "Ajairajpura",
+                      "Awania",
+                      "Bagru",
+                      "Begas",
+                      "Dehmi Kalan",
+                      "Gadota",
+                      "Jharna",
+                      "Mahlan",
+                      "Rampura Unti"
+                  ],
+        "count":  9
+    },
+    {
+        "pin":  "303008",
+        "areas":  [
+                      "Dantri",
+                      "Dhandholi",
+                      "Dudu",
+                      "Gagardoo",
+                      "Gehlota",
+                      "Harsoli",
+                      "Khudiyala",
+                      "Ladera",
+                      "Nanan",
+                      "Padasoli",
+                      "Rasili",
+                      "Rehlana",
+                      "Sakhoon",
+                      "Sali",
+                      "Sewa",
+                      "Sinodia",
+                      "Sirohi Kalan"
+                  ],
+        "count":  17
+    },
+    {
+        "pin":  "303009",
+        "areas":  [
+                      "Dhamana",
+                      "Gangoti Kalan",
+                      "Jhag",
+                      "Kansel",
+                      "Mandore",
+                      "Mozmabad",
+                      "Sanwali"
+                  ],
+        "count":  7
+    },
+    {
+        "pin":  "303012",
+        "areas":  [
+                      "Burthal",
+                      "Dantli",
+                      "Dayarampura",
+                      "Faliawas",
+                      "Girdharipura",
+                      "Jeetawal",
+                      "Kanota",
+                      "Kunthada Khurd",
+                      "Mangarh Khokhawala",
+                      "Nayla",
+                      "Papad"
+                  ],
+        "count":  11
+    },
+    {
+        "pin":  "303102",
+        "areas":  [
+                      "Beelwadi",
+                      "Chhitoli",
+                      "Kuthada",
+                      "Papri",
+                      "Sothana",
+                      "Viratnagar"
+                  ],
+        "count":  6
+    },
+    {
+        "pin":  "303103",
+        "areas":  [
+                      "Badi Jori",
+                      "Badodia",
+                      "Bidara",
+                      "Chhapra Kalan (Shahpura)",
+                      "Chhapra Khurd",
+                      "Chimanpura",
+                      "Devan",
+                      "Devipura",
+                      "Ghasipura",
+                      "Jaje Kalan",
+                      "Kant",
+                      "Khori",
+                      "Let Ka Bas",
+                      "Nathawala",
+                      "Nithara",
+                      "Rampura",
+                      "Saiwad",
+                      "Shahpura"
+                  ],
+        "count":  18
+    },
+    {
+        "pin":  "303104",
+        "areas":  [
+                      "Bishangarh",
+                      "Chandwaji",
+                      "Chitanu Kalan",
+                      "Dev Ka Harwada",
+                      "Lakher",
+                      "Manoharpur",
+                      "Manoharpur So Jaipur",
+                      "Nawalpura",
+                      "Sirohi",
+                      "Veelpur"
+                  ],
+        "count":  10
+    },
+    {
+        "pin":  "303105",
+        "areas":  [
+                      "Banar",
+                      "Banethi",
+                      "Beri",
+                      "Chhardera",
+                      "Chimanpura",
+                      "Deota",
+                      "Kalyanpura Kalan",
+                      "Kharab",
+                      "Nareda",
+                      "Purshottampura",
+                      "Raikaranpura",
+                      "Sarund",
+                      "Suklawas"
+                  ],
+        "count":  13
+    },
+    {
+        "pin":  "303106",
+        "areas":  [
+                      "Barnagar",
+                      "Bhonawas",
+                      "Buchara",
+                      "Fatehpura Khurd",
+                      "Khelana",
+                      "Panditpura",
+                      "Paota",
+                      "Paotajaipur",
+                      "Rampura",
+                      "Taskola",
+                      "Thikariya",
+                      "Torda Kalan"
+                  ],
+        "count":  12
+    },
+    {
+        "pin":  "303107",
+        "areas":  [
+                      "Bhainslana",
+                      "Bhuri Baraja",
+                      "Dantil",
+                      "Dwarikapura",
+                      "Jodhpura",
+                      "Pathredi",
+                      "Pragpura",
+                      "Raghunathpura",
+                      "Suderpura Dhadha",
+                      "Sujatnagar"
+                  ],
+        "count":  10
+    },
+    {
+        "pin":  "303108",
+        "areas":  [
+                      "Chaturbhuj",
+                      "Gonera",
+                      "Goverdhanpura",
+                      "Kalyanpura",
+                      "Kansli",
+                      "Keshwana",
+                      "Kotputli",
+                      "Kujota",
+                      "Molaheda",
+                      "Mordha",
+                      "Nangal Panditpura",
+                      "Paniyala",
+                      "Pawana",
+                      "Ramsinghpura",
+                      "Sangteda",
+                      "Sunderpura"
+                  ],
+        "count":  16
+    },
+    {
+        "pin":  "303109",
+        "areas":  [
+                      "Bandha Jamwaramgarh",
+                      "Booj",
+                      "Jamwa Ramgarh",
+                      "Kharkara",
+                      "Khawa",
+                      "Lalwas",
+                      "Mahangi",
+                      "Manota",
+                      "Mathasula",
+                      "Raisar",
+                      "Samred Kalan"
+                  ],
+        "count":  11
+    },
+    {
+        "pin":  "303110",
+        "areas":  [
+                      "Bhalloji",
+                      "Bhankari",
+                      "Kairodi",
+                      "Karoli",
+                      "Mandha",
+                      "Panchudala",
+                      "Rajnauta"
+                  ],
+        "count":  7
+    },
+    {
+        "pin":  "303119",
+        "areas":  [
+                      "Antela",
+                      "Bagawas Ahiran",
+                      "Bagawas Choriyasi",
+                      "Bajrangpura",
+                      "Bhabroo",
+                      "Jawanpura",
+                      "Luhakna Khurd"
+                  ],
+        "count":  7
+    },
+    {
+        "pin":  "303120",
+        "areas":  [
+                      "Amloda",
+                      "Behlod",
+                      "Bobadi",
+                      "Chharsa",
+                      "Dantala Meena",
+                      "Dhola",
+                      "Gathwadi",
+                      "Jaichandpura",
+                      "Kanwarpura",
+                      "Khora Lad Khani",
+                      "Surana",
+                      "Tala"
+                  ],
+        "count":  12
+    },
+    {
+        "pin":  "303121",
+        "areas":  "Nims University",
+        "count":  1
+    },
+    {
+        "pin":  "303122",
+        "areas":  "Vedaant Gyan Valley",
+        "count":  1
+    },
+    {
+        "pin":  "303123",
+        "areas":  "Karansar",
+        "count":  1
+    },
+    {
+        "pin":  "303124",
+        "areas":  [
+                      "Bobas",
+                      "Hingonia",
+                      "Jorpura Sundariawas",
+                      "Kalakh"
+                  ],
+        "count":  4
+    },
+    {
+        "pin":  "303301",
+        "areas":  [
+                      "Bassi",
+                      "Bassi Chak",
+                      "Bassi So Jaipur",
+                      "Benada",
+                      "Chanwandia",
+                      "Deogaon",
+                      "Doodhali",
+                      "Kacholiya",
+                      "Lalgarh",
+                      "Manoharpura",
+                      "Mansar Khedi",
+                      "Palawalan Jatan",
+                      "Toda Bhata"
+                  ],
+        "count":  13
+    },
+    {
+        "pin":  "303302",
+        "areas":  [
+                      "Anantpura",
+                      "Bas Badwa",
+                      "Danau Kalan",
+                      "Garh",
+                      "Karangarh",
+                      "Mahadeopura",
+                      "Toonga"
+                  ],
+        "count":  7
+    },
+    {
+        "pin":  "303305",
+        "areas":  [
+                      "Badwa",
+                      "Banskho",
+                      "Dharampura",
+                      "Dhula",
+                      "Hansmahal",
+                      "Jatwara",
+                      "Jhajwar",
+                      "Jhar",
+                      "Newar",
+                      "Padasoli",
+                      "Rajpura"
+                  ],
+        "count":  11
+    },
+    {
+        "pin":  "303328",
+        "areas":  [
+                      "Bhadwa",
+                      "Bhaislana",
+                      "Bhojpura",
+                      "Chirnotiya",
+                      "Dhani Boraj",
+                      "Dheendha",
+                      "Hingonia",
+                      "Jobner",
+                      "Jorpura",
+                      "Jorpura Sundariawas",
+                      "Kalakh",
+                      "Kodi",
+                      "Mundoti",
+                      "Sinodiya"
+                  ],
+        "count":  14
+    },
+    {
+        "pin":  "303329",
+        "areas":  "A C Jobner",
+        "count":  1
+    },
+    {
+        "pin":  "303338",
+        "areas":  [
+                      "Akoda",
+                      "Bobas",
+                      "Boraj",
+                      "Gudha Bersal",
+                      "Hirnoda",
+                      "Kachroda",
+                      "Malyawas",
+                      "Phulera",
+                      "Phulera Bazar",
+                      "Rojdi",
+                      "Shardulpura",
+                      "Teja Ka Bas",
+                      "Ugariwas"
+                  ],
+        "count":  13
+    },
+    {
+        "pin":  "303348",
+        "areas":  [
+                      "Chainpura",
+                      "Gidhani",
+                      "Mamana",
+                      "Marwa",
+                      "Naraina",
+                      "Sanwarda",
+                      "Sawarda",
+                      "Srirampura"
+                  ],
+        "count":  8
+    },
+    {
+        "pin":  "303503",
+        "areas":  "Kalyanpura",
+        "count":  1
+    },
+    {
+        "pin":  "303507",
+        "areas":  "Nabhawala",
+        "count":  1
+    },
+    {
+        "pin":  "303509",
+        "areas":  "Udaipuria",
+        "count":  1
+    },
+    {
+        "pin":  "303601",
+        "areas":  [
+                      "Amarsar",
+                      "Hanutia",
+                      "Hanutpura",
+                      "Markhi",
+                      "Nayan",
+                      "Radawas"
+                  ],
+        "count":  6
+    },
+    {
+        "pin":  "303602",
+        "areas":  [
+                      "Astikalan",
+                      "Badhal",
+                      "Deva Ka Bas",
+                      "Gudhaliya",
+                      "Itawa",
+                      "Kishanpura",
+                      "Luniawas",
+                      "Nangal Govind",
+                      "Turkyawas"
+                  ],
+        "count":  9
+    },
+    {
+        "pin":  "303603",
+        "areas":  [
+                      "Bagawas",
+                      "Baseri Khurd",
+                      "Bhainsawa",
+                      "Doongri Khurd",
+                      "Doongrikalan",
+                      "Harsoli",
+                      "Karansar",
+                      "Khedi Milk",
+                      "Kishangarh Renwal",
+                      "Lalasar",
+                      "Mundiagaarh",
+                      "Ramjipura",
+                      "Renwal",
+                      "Surmalikpur"
+                  ],
+        "count":  14
+    },
+    {
+        "pin":  "303604",
+        "areas":  [
+                      "Asalpur",
+                      "Bichoon",
+                      "Habaspura",
+                      "Kazipura",
+                      "Khandel",
+                      "Korsina",
+                      "Manda Bhim Singh",
+                      "Mokhampura",
+                      "Salt Colony",
+                      "Sambhar",
+                      "Tyod"
+                  ],
+        "count":  11
+    },
+    {
+        "pin":  "303701",
+        "areas":  [
+                      "Bhato Ki Gali",
+                      "Chatarpura",
+                      "Deogudha",
+                      "Jahota",
+                      "Jairampura",
+                      "Jalsu",
+                      "Kanipura",
+                      "Nangal Ladi",
+                      "Naradpura",
+                      "Punana",
+                      "Radahkishanpura",
+                      "Raghunathpura"
+                  ],
+        "count":  12
+    },
+    {
+        "pin":  "303702",
+        "areas":  [
+                      "Chomu",
+                      "Hadota",
+                      "Khadi Bagh",
+                      "Sirsali",
+                      "Tankarda",
+                      "Tripolia Chomu"
+                  ],
+        "count":  6
+    },
+    {
+        "pin":  "303704",
+        "areas":  [
+                      "Anantpura",
+                      "Bhurthal",
+                      "Chetawala",
+                      "Jaitpura I A",
+                      "Khore Shyamdas",
+                      "Rambura Dabari"
+                  ],
+        "count":  6
+    },
+    {
+        "pin":  "303706",
+        "areas":  [
+                      "Bassi Naga",
+                      "Bhamori",
+                      "Durjania Was",
+                      "Kalwad",
+                      "Kalwar",
+                      "Kapriyawas Kalan",
+                      "Machwa",
+                      "Mundota",
+                      "Pachar"
+                  ],
+        "count":  9
+    },
+    {
+        "pin":  "303712",
+        "areas":  [
+                      "Anantpura",
+                      "Bhutera",
+                      "Dhoblai",
+                      "Dhodsar",
+                      "Govindgarh",
+                      "Govindgarh So Jaipur",
+                      "Hasteda",
+                      "Malikpur",
+                      "Manda Bhinda",
+                      "Nangal Turkan"
+                  ],
+        "count":  10
+    },
+    {
+        "pin":  "303801",
+        "areas":  [
+                      "Alisar",
+                      "Chinoi",
+                      "Dhola Ka Bas",
+                      "Kaladera",
+                      "Kanarpura",
+                      "Naupura",
+                      "Pratapura",
+                      "Raithal",
+                      "Sandarsar"
+                  ],
+        "count":  9
+    },
+    {
+        "pin":  "303803",
+        "areas":  [
+                      "Bilanderpur",
+                      "Govindpura Baseri",
+                      "Kariri",
+                      "Khejroli",
+                      "Singot Kalan",
+                      "Singot Khurd"
+                  ],
+        "count":  6
+    },
+    {
+        "pin":  "303804",
+        "areas":  [
+                      "Amarpura",
+                      "Charanwas",
+                      "Dhanota",
+                      "Etwa Bhopji",
+                      "Nangal Koju",
+                      "Niwana",
+                      "Raopura",
+                      "Tigaria"
+                  ],
+        "count":  8
+    },
+    {
+        "pin":  "303805",
+        "areas":  [
+                      "Bagwara",
+                      "Bilochi",
+                      "Cheethwari",
+                      "Chonp",
+                      "Daulatpura",
+                      "Israwala",
+                      "Manpura Machedi",
+                      "Mauzamabad",
+                      "Morija",
+                      "Rundal",
+                      "Sevapura",
+                      "Sewapura"
+                  ],
+        "count":  12
+    },
+    {
+        "pin":  "303806",
+        "areas":  [
+                      "Bansa",
+                      "Dholi",
+                      "Gulab Bari",
+                      "Jatanwali",
+                      "Mahar Kalan",
+                      "Mahar Khurd",
+                      "Naya Bas",
+                      "Samod",
+                      "Shivsinghpura"
+                  ],
+        "count":  9
+    },
+    {
+        "pin":  "303807",
+        "areas":  [
+                      "Bhopawa",
+                      "Hathnoda",
+                      "Loharwada",
+                      "Nangal Bharda",
+                      "Udaipuria"
+                  ],
+        "count":  5
+    },
+    {
+        "pin":  "303901",
+        "areas":  [
+                      "Akodiya",
+                      "Chaksu",
+                      "Chhandel Kalan",
+                      "Garwasi",
+                      "Kadera",
+                      "Kareda Khurd",
+                      "Kothoon",
+                      "Malpuria",
+                      "Mandlia Meda",
+                      "Nimodiya",
+                      "Sanwalia",
+                      "Sawai Madhosinghpura",
+                      "Shaakar Khawda",
+                      "Silki Doongari",
+                      "Tamariya",
+                      "Thali",
+                      "Thoomli Ka Bas"
+                  ],
+        "count":  17
+    },
+    {
+        "pin":  "303903",
+        "areas":  [
+                      "Badapadampura",
+                      "Chandlai",
+                      "Khajalpura",
+                      "Khijuria Brahmin",
+                      "Kumariawas",
+                      "Sambharia",
+                      "Shivdaspura",
+                      "Teetaria",
+                      "Toontoli",
+                      "Yaarlipura"
+                  ],
+        "count":  10
+    },
+    {
+        "pin":  "303904",
+        "areas":  [
+                      "Bhapura",
+                      "Chittora",
+                      "Chittora Renwal",
+                      "Dabla Kalan",
+                      "Gohandi",
+                      "Harsulia",
+                      "Mohabatpura",
+                      "Pahandia",
+                      "Panwalia",
+                      "Peepla",
+                      "Renwal Manji"
+                  ],
+        "count":  11
+    },
+    {
+        "pin":  "303905",
+        "areas":  [
+                      "Badanpura",
+                      "Balawala",
+                      "Dadiya",
+                      "Karolan Ka Barh",
+                      "Vatika",
+                      "Vidhani"
+                  ],
+        "count":  6
+    },
+    {
+        "pin":  "303908",
+        "areas":  [
+                      "Achalpura",
+                      "Arp Dhelana",
+                      "Barodiya",
+                      "Jhapda Kalan",
+                      "Kashipura",
+                      "Khera Raniwas",
+                      "Kotkhawada",
+                      "Radoli",
+                      "Ram Nagar",
+                      "Roopa Hedi Kalan",
+                      "Roopahedi Khurd",
+                      "Theekariya Gujran",
+                      "Theekariya Meena"
+                  ],
+        "count":  13
+    }
+]

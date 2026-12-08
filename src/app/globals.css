@@ -1,0 +1,420 @@
+/*
+ * Web fonts are loaded through next/font in src/app/layout.tsx, which
+ * self-hosts them from our own origin.
+ */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Universal Modal Backdrop & Body Scroll Lock */
+html.modal-open,
+body.modal-open {
+  overflow: hidden !important;
+  overscroll-behavior: none !important;
+}
+
+.modal-backdrop-blur {
+  background-color: rgba(24, 32, 33, 0.78) !important;
+  backdrop-filter: blur(8px) !important;
+  -webkit-backdrop-filter: blur(8px) !important;
+}
+
+/* ── Property Clinic Nagpur Design Tokens (Derived strictly from Logo Colors: #51A7B0 & #343434) ── */
+:root {
+  /* Logo Brand Teal */
+  --color-terracotta: #51A7B0;
+  --color-terracotta-hover: #3F9099;
+  --color-terracotta-dark: #2B6E76;
+  --color-terracotta-light: #EAF6F7;
+  --color-pink-city: #51A7B0;
+
+  /* Deep Charcoal & Slate Accent (from Logo Typography) */
+  --color-royal-green: #343434;
+  --color-royal-green-hover: #222626;
+  --color-royal-green-light: #EBF2F3;
+
+  /* Clean Clinical Light Surfaces */
+  --color-sandstone: #EFF7F8;
+  --color-sandstone-light: #F7FBFC;
+  --color-sandstone-dark: #E2EFF1;
+  --color-sandstone-border: #CCE2E5;
+
+  /* Muted Teal-Slate Accent */
+  --color-gold: #3F9099;
+  --color-gold-hover: #2B6E76;
+  --color-gold-light: #EAF6F7;
+
+  /* Text & Contrast */
+  --color-text-royal: #262A2B;
+  --color-text-secondary: #485051;
+  --color-text-muted: #616D6E;
+
+  /* Surface & Base */
+  --color-bg: #F5FAFB;
+  --color-surface: #FFFFFF;
+  --color-border: #D5E7E9;
+
+  --shadow-heritage-sm: 0 2px 6px rgba(52, 52, 52, 0.04), 0 0 0 1px rgba(204, 226, 229, 0.65);
+  --shadow-heritage-md: 0 6px 18px rgba(52, 52, 52, 0.06), 0 0 0 1px rgba(204, 226, 229, 0.85);
+  --shadow-heritage-lg: 0 12px 30px rgba(43, 110, 118, 0.1), 0 0 0 1px rgba(81, 167, 176, 0.25);
+  --shadow-heritage-xl: 0 20px 40px rgba(43, 110, 118, 0.14), 0 0 0 1px rgba(81, 167, 176, 0.32);
+
+  /* ── Shared Component Tokens ── */
+  --vg-terracotta: #51A7B0;
+  --vg-terracotta-dark: #3F9099;
+  --vg-terracotta-deep: #2B6E76;
+  --vg-terracotta-light: #69B9C1;
+  --vg-green: #343434;
+  --vg-page: #F5FAFB;
+  --vg-white: #FFFFFF;
+  --vg-ink: #262A2B;
+  --vg-ink-soft: #485051;
+  --vg-ink-muted: #616D6E;
+  --vg-checkbox-border: #8FA6A8;
+  --vg-border: #CCE2E5;
+  --vg-bar: #E8F3F4;
+  --vg-bar-line: #C8DFE2;
+  --vg-cc-bg: #EFF7F8;
+  --vg-cc-border: #D5E7E9;
+  --vg-danger: #B3261E;
+  --vg-otp-off-bg: #DCEAEB;
+  --vg-otp-off-text: #7A8D8F;
+  --vg-offer-from: #EAF6F7;
+  --vg-offer-to: #DCEFF1;
+  --vg-offer-line: #B8DCE0;
+  --vg-offer-ink: #2B6E76;
+  --vg-offer-ink-2: #3F9099;
+  --vg-offer-track: #C5E4E7;
+  --vg-font: var(--font-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
+
+  --vg-column: 390px;
+  --vg-side: 16px;
+  --vg-otp-side: 20px;
+  --vg-input-h: 52px;
+  --vg-input-r: 14px;
+  --vg-input-border: 2px;
+  --vg-reg-h: 56px;
+  --vg-reg-r: 14px;
+  --vg-reg-icon: 32px;
+  --vg-btn-h: 54px;
+  --vg-btn-r: 16px;
+  --vg-bar-h: 78px;
+  --vg-post: 78px;
+  --vg-oval-w: 62px;
+  --vg-oval-h: 40px;
+  --vg-tab-icon: 27px;
+  --vg-otp-hero-h: 300px;
+  --vg-otp-box-w: 44px;
+  --vg-otp-box-h: 40px;
+  --vg-otp-gap: 10px;
+}
+
+/* ── Base Setup ── */
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body, input, button, select, textarea {
+  font-family: var(--font-jakarta), 'Plus Jakarta Sans', sans-serif;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text-royal);
+  font-family: var(--font-jakarta), 'Plus Jakarta Sans', sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  background-image:
+    radial-gradient(#D5E7E9 0.75px, transparent 0.75px),
+    radial-gradient(#D5E7E9 0.75px, #F5FAFB 0.75px);
+  background-size: 30px 30px;
+  background-position: 0 0, 15px 15px;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+.vassgo-jakarta h1,
+.vassgo-jakarta h2,
+.vassgo-jakarta h3,
+.vassgo-jakarta h4 {
+  font-family: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+}
+
+.font-heritage {
+  font-family: var(--font-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+.font-display-hero {
+  font-family: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  letter-spacing: -0.025em;
+}
+
+/* ── Custom Teal Scrollbar ── */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #EAF4F5;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #94C9CE;
+  border-radius: 9999px;
+  border: 2px solid #EAF4F5;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #51A7B0;
+}
+
+::selection {
+  background: #EAF6F7;
+  color: #2B6E76;
+}
+
+/* ── Layout Utilities ── */
+.max-w-content {
+  max-width: 1260px;
+}
+
+/* ── Cards & Surfaces ── */
+.card-heritage {
+  background: #FFFFFF;
+  border: 1px solid var(--color-sandstone-border);
+  border-radius: 24px;
+  box-shadow: var(--shadow-heritage-md);
+}
+
+.card-heritage-hover {
+  background: #FFFFFF;
+  border: 1px solid var(--color-sandstone-border);
+  border-radius: 24px;
+  box-shadow: var(--shadow-heritage-md);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.card-heritage-hover:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-heritage-xl);
+  border-color: #51A7B0;
+}
+
+/* ── Hero Gradient (Teal & Clean Mist) ── */
+.hero-pinkcity {
+  background: linear-gradient(135deg, #FFFFFF 0%, #EFF7F8 52%, #E2F1F3 100%);
+  border-bottom: 2px solid #CCE2E5;
+  position: relative;
+}
+
+.hero-pinkcity::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle at 12% 20%, rgba(81, 167, 176, 0.11) 0%, transparent 42%),
+    radial-gradient(circle at 88% 80%, rgba(52, 52, 52, 0.06) 0%, transparent 42%);
+  pointer-events: none;
+}
+
+/* ── Primary & Secondary Buttons (Logo Teal & Charcoal) ── */
+.btn-terracotta {
+  background: linear-gradient(135deg, #51A7B0 0%, #3F9099 100%);
+  color: #FFFFFF;
+  padding: 12px 24px;
+  border-radius: 16px;
+  font-weight: 800;
+  font-size: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(81, 167, 176, 0.3);
+  transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-decoration: none;
+}
+
+.btn-terracotta:hover {
+  background: linear-gradient(135deg, #3F9099 0%, #2B6E76 100%);
+  box-shadow: 0 6px 20px rgba(43, 110, 118, 0.36);
+  transform: translateY(-1.5px);
+}
+
+.btn-terracotta:active {
+  transform: translateY(1px) scale(0.98);
+}
+
+.btn-royal-green {
+  background: linear-gradient(135deg, #343434 0%, #222626 100%);
+  color: #FFFFFF;
+  padding: 12px 24px;
+  border-radius: 16px;
+  font-weight: 800;
+  font-size: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(52, 52, 52, 0.25);
+  transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-decoration: none;
+}
+
+.btn-royal-green:hover {
+  background: linear-gradient(135deg, #222626 0%, #141717 100%);
+  box-shadow: 0 6px 20px rgba(52, 52, 52, 0.35);
+  transform: translateY(-1.5px);
+}
+
+.btn-sandstone {
+  background: #FFFFFF;
+  color: #343434;
+  padding: 11px 22px;
+  border-radius: 16px;
+  font-weight: 800;
+  font-size: 14px;
+  border: 1.5px solid #CCE2E5;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.btn-sandstone:hover {
+  background: #EAF6F7;
+  border-color: #51A7B0;
+  color: #2B6E76;
+}
+
+.btn-whatsapp {
+  background: linear-gradient(135deg, #51A7B0 0%, #2B6E76 100%);
+  color: #FFFFFF;
+  padding: 10px 18px;
+  border-radius: 14px;
+  font-weight: 800;
+  font-size: 13px;
+  border: none;
+  box-shadow: 0 4px 14px rgba(43, 110, 118, 0.28);
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+}
+
+.btn-whatsapp:hover {
+  background: linear-gradient(135deg, #3F9099 0%, #1F555B 100%);
+  box-shadow: 0 6px 20px rgba(43, 110, 118, 0.38);
+  transform: translateY(-1px);
+}
+
+/* ── Badges & Status Pills ── */
+.badge-jaipur-verified {
+  background: linear-gradient(135deg, #EAF6F7 0%, #D5ECEF 100%);
+  color: #2B6E76;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  border: 1px solid #A8D6DB;
+  box-shadow: 0 2px 6px rgba(81, 167, 176, 0.14);
+}
+
+.badge-heritage {
+  background: linear-gradient(135deg, #EAF6F7 0%, #DCEFF1 100%);
+  color: #2B6E76;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  border: 1px solid #B8DCE0;
+}
+
+.badge-gold {
+  background: linear-gradient(135deg, #EFF3F4 0%, #E1E7E8 100%);
+  color: #343434;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  border: 1px solid #C8D2D4;
+}
+
+/* ── Form Inputs ── */
+.input-heritage {
+  width: 100%;
+  padding: 12px 18px;
+  border: 2px solid #CCE2E5;
+  border-radius: 16px;
+  font-size: 14px;
+  font-family: inherit;
+  background-color: #FFFFFF;
+  color: #262A2B;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.input-heritage:focus {
+  border-color: #51A7B0;
+  box-shadow: 0 0 0 3px rgba(81, 167, 176, 0.15);
+  background-color: #FFFFFF;
+}
+
+.input-heritage::placeholder {
+  color: #7D8B8C;
+}
+
+/* ── Mobile Utilities ── */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (max-width: 768px) {
+  body {
+    padding-bottom: 72px;
+  }
+}
+
+@keyframes vassgo-shake {
+  0%, 100% { transform: translateX(0); }
+  20%, 60% { transform: translateX(-6px); }
+  40%, 80% { transform: translateX(6px); }
+}
+
+.animate-vassgo-shake {
+  animation: vassgo-shake 300ms ease-in-out;
+}
