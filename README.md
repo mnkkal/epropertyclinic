@@ -1,4 +1,4 @@
-# 🏰 Vassgo Pink City — Direct Landlord Rental Marketplace (Jaipur)
+# 🏰 Eproperty Clinic
 
 A full-stack, enterprise-grade rental marketplace and PropTech management platform engineered specifically for **Jaipur, Rajasthan**. Connects verified property owners directly with genuine tenants with 0% brokerage fees, manual ownership auditing (JVVNL bills / Registry), 2FA SMS security, and automated cloud sync.
 
@@ -6,7 +6,6 @@ A full-stack, enterprise-grade rental marketplace and PropTech management platfo
 
 ## 🌟 Key Highlights & Features
 
-- **🏛️ Hyperlocal Pink City Architecture**: Dedicated search engine and filters covering all 22 prime Jaipur localities (Vaishali Nagar, Mansarovar, Jagatpura, Malviya Nagar, Raja Park, C-Scheme, Tonk Road, etc.).
 - **🔒 0% Brokerage & Direct Owner Connections**: Direct WhatsApp and phone inquiry routing to verified landlords with zero middleman spam.
 - **🛡️ 7-Desk Enterprise Admin Command Suite**:
   - **Overview Desk**: Real-time platform KPI metrics and audit summaries.
@@ -39,24 +38,14 @@ A full-stack, enterprise-grade rental marketplace and PropTech management platfo
 - [Node.js](https://nodejs.org/) (Version 18.x or higher)
 - npm or yarn
 
-### 2. Clone and Install Dependencies
-```bash
-git clone https://github.com/aayushsrivastava06/vassgo-jaipur.git
-cd vassgo-jaipur
-npm install
-```
+
 
 ### 3. Configure Environment Variables
 Create a `.env.local` file in the root directory (refer to `.env.example`):
 ```env
-# Master Super Admin Credentials
-ADMIN_EMAIL=admin@vassgo.com
-ADMIN_PASSWORD=your_secure_admin_password_here
-ADMIN_PIN=your_6_digit_security_pin
 
-# SMS OTP Gateway (2Factor.in)
-TWO_FACTOR_API_KEY=your_2factor_api_key
-TWO_FACTOR_OTP_TEMPLATE=Vassgo
+
+
 
 # Cloud Storage (Cloudinary)
 CLOUDINARY_CLOUD_NAME=your_cloud_name
@@ -98,14 +87,6 @@ The platform is optimized for zero-configuration continuous deployment on [Verce
 
 ## 🔐 Master Security Clearance
 
-To access the Admin Command Suite in development or production:
-- **URL**: `/admin/login`
-- **Email**: `admin@vassgo.com`
-- **Password**: `VassgoAdmin@2026`
-- **Security PIN**: `789012`
-
 ---
 
-## 📄 License & Intellectual Property
 
-Copyright © 2026 Vassgo. All rights reserved. Built with ❤️ for Jaipur.
