@@ -4,6 +4,7 @@ import React, { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
 import { MessageCircle } from "lucide-react";
 import { useAuth } from "@/context/AuthContext";
+import { BUSINESS_WHATSAPP_NUMBER } from "@/lib/site";
 import { useBodyScrollLock } from "@/lib/useBodyScrollLock";
 import {
   subscribeNeedHelpContext,
@@ -493,7 +494,7 @@ export default function NeedHelpFloatingWidget() {
                 <div className="mt-[10px] space-y-[10px]">
                   {/* Row 1: Chat on WhatsApp */}
                   <a
-                    href="https://wa.me/919325586151"
+                    href={`https://wa.me/${BUSINESS_WHATSAPP_NUMBER}`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-full bg-white border-[1.5px] border-[#CCE2E5] rounded-[14px] px-[12px] py-[11px] flex items-center gap-[12px] hover:bg-[#F5FAFB] active:bg-[#E2F1F3] transition text-left"

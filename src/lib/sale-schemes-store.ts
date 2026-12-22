@@ -1,8 +1,11 @@
 import crypto from "node:crypto";
 import { getDb } from "@/lib/db/client";
 import { sql } from "drizzle-orm";
+import { BUSINESS_PHONE_DISPLAY } from "@/lib/site";
 
 const DEFAULT_SCHEME_IMAGE = "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=900&q=80&auto=format&fit=crop";
+
+const SITE_VISIT_ANSWER = `Click Enquire on WhatsApp or call Property Clinic Nagpur at ${BUSINESS_PHONE_DISPLAY} for an instant site visit.`;
 
 export interface SaleSchemeFaq {
   q: string;
@@ -71,7 +74,7 @@ export const DEFAULT_NAGPUR_SCHEMES: SaleSchemeRecord[] = [
       },
       {
         q: "How can I schedule a site visit on South Ambazari Road?",
-        a: "Click Enquire on WhatsApp or call Property Clinic Nagpur at +91 93255 86151 for an instant site visit.",
+        a: SITE_VISIT_ANSWER,
       },
     ],
   },
@@ -295,6 +298,14 @@ function mapRow(row: any): SaleSchemeRecord {
   const primaryImage = row.image_url || images[0] || "";
   const mergedImages = images.length > 0 ? images : primaryImage ? [primaryImage] : [];
   const aeoFaqs = safeJsonArray<SaleSchemeFaq>(row.aeo_faqs);
+  // Older seeded databases may still contain the original company contact in this FAQ.
+  if (row.id === "pc-nag-01") {
+    for (const faq of aeoFaqs) {
+      if (faq?.a === "Click Enquire on WhatsApp or call Property Clinic Nagpur at +91 93255 86151 for an instant site visit.") {
+        faq.a = SITE_VISIT_ANSWER;
+      }
+    }
+  }
 
   return {
     id: row.id,

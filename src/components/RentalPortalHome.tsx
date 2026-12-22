@@ -28,6 +28,7 @@ import { NAGPUR_LOCALITIES } from "@/lib/utils";
 import {
   SITE_NAME,
   SITE_TAGLINE,
+  BUSINESS_AREA,
   BUSINESS_PHONE_DISPLAY,
   buildWhatsAppUrl,
 } from "@/lib/site";
@@ -53,7 +54,7 @@ const TRUST_PILLARS = [
   {
     icon: Headphones,
     title: "Nagpur Local Support",
-    desc: `Visit our South Ambazari Road office or reach ${BUSINESS_PHONE_DISPLAY} anytime.`,
+    desc: `Visit our office in ${BUSINESS_AREA} or reach ${BUSINESS_PHONE_DISPLAY} anytime.`,
   },
 ];
 
