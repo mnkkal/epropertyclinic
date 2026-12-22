@@ -27,6 +27,7 @@ export type ModerationOutcome =
   | { ok: true; property: Property; message: string }
   | { ok: false; httpStatus: number; field?: string; error: string };
 import crypto from 'node:crypto';
+import { isValidNagpurPincode } from '@/lib/property-validation';
 
 function deterministicUuid(namespace: string, input: string): string {
   const hash = crypto.createHash('sha256').update(`${namespace}:${input}`).digest('hex');
@@ -59,6 +60,83 @@ function matchProperty(idOrCode: string) {
   return eq(schema.properties.listingCode, idOrCode);
 }
 
+const JAIPUR_CITY_ID = '00000000-0000-0000-0000-000000000001';
+const NAGPUR_CITY_ID = deterministicUuid('vassgo:city', 'nagpur');
+
+async function resolveLocation(tx: any, locality: string, pincode: string) {
+  if (isValidNagpurPincode(pincode)) {
+    await tx.insert(schema.cities).values({
+      id: NAGPUR_CITY_ID, name: 'Nagpur', slug: 'nagpur', state: 'Maharashtra',
+    }).onConflictDoNothing();
+    const [nagpur] = await tx.select({ id: schema.cities.id }).from(schema.cities)
+      .where(eq(schema.cities.slug, 'nagpur')).limit(1);
+    return findLocality(tx, nagpur.id, locality, pincode, 'Maharashtra');
+  }
+  return findLocality(tx, JAIPUR_CITY_ID, locality, pincode, 'Rajasthan');
+}
+
+async function findLocality(tx: any, cityId: string, locality: string, pincode: string, state: string) {
+  const slug = slugify(locality) || deterministicUuid('vassgo:locality-slug', locality);
+  await tx.insert(schema.localities).values({
+    id: deterministicUuid('vassgo:locality', cityId + ':' + slug),
+    cityId, name: locality, slug, pincodes: [pincode],
+  }).onConflictDoNothing();
+  const [row] = await tx.select({ id: schema.localities.id }).from(schema.localities)
+    .where(and(eq(schema.localities.cityId, cityId), eq(schema.localities.slug, slug))).limit(1);
+  return { cityId, localityId: row.id, state };
+}
+
+async function writePropertyPhotos(tx: any, propUuid: string, landlordUuid: string, images: string[]) {
+  let order = 0;
+  let coverAssetId: string | null = null;
+  for (const imgUrl of new Set(images)) {
+    const assetUuid = deterministicUuid('vassgo:asset', `${propUuid}:${imgUrl}`);
+    await tx.insert(schema.mediaAssets).values({
+      id: assetUuid,
+      ownerId: landlordUuid,
+      purpose: 'property_photo',
+      visibility: 'public',
+      filename: 'photo.jpg',
+      mimeType: 'image/jpeg',
+      byteSize: 100000,
+      lifecycleState: 'ready',
+    }).onConflictDoNothing();
+
+    const [location] = await tx.select({ id: schema.assetLocations.id })
+      .from(schema.assetLocations)
+      .where(eq(schema.assetLocations.assetId, assetUuid))
+      .limit(1);
+    if (!location) {
+      await tx.insert(schema.assetLocations).values({
+        assetId: assetUuid,
+        provider: 'local',
+        storageKey: imgUrl,
+        publicId: imgUrl,
+        isPrimary: true,
+      });
+    }
+
+    await tx.insert(schema.propertyMedia).values({
+      propertyId: propUuid,
+      assetId: assetUuid,
+      sortOrder: order,
+      roomLabel: order === 0 ? 'Living Room' : `Photo ${order + 1}`,
+    }).onConflictDoNothing({
+      target: [schema.propertyMedia.propertyId, schema.propertyMedia.assetId],
+    });
+
+    if (order === 0) coverAssetId = assetUuid;
+    order++;
+  }
+
+  if (coverAssetId) {
+    await tx.insert(schema.propertyCoverMedia).values({
+      propertyId: propUuid,
+      assetId: coverAssetId,
+    }).onConflictDoNothing();
+  }
+}
+
 export class PropertyRepository {
   private async mapPropertyDto(propRow: any): Promise<Property> {
     const db = await getDb();
@@ -68,6 +146,11 @@ export class PropertyRepository {
     const address = (await db.select().from(schema.propertyAddresses).where(eq(schema.propertyAddresses.propertyId, propId)).limit(1))[0];
     const details = (await db.select().from(schema.propertyDetails).where(eq(schema.propertyDetails.propertyId, propId)).limit(1))[0];
     const terms = (await db.select().from(schema.propertyTerms).where(eq(schema.propertyTerms.propertyId, propId)).limit(1))[0];
+
+    const nagpurPincode = isValidNagpurPincode(address?.pincode);
+    const [city] = address ? await db.select({ name: schema.cities.name })
+      .from(schema.cities).where(eq(schema.cities.id, address.cityId)).limit(1) : [];
+    const cityName = nagpurPincode ? 'Nagpur' : city?.name || 'Jaipur';
 
     // Load locality name
     let localityName = 'Vaishali Nagar';
@@ -170,21 +253,21 @@ export class PropertyRepository {
       bhkLabel: `${details?.bhk ?? 1} BHK`,
       bathrooms: details?.bathrooms ?? 1,
       balconies: details?.balconies ?? 0,
-      carpetArea: Number(details?.carpetArea || 500),
+      carpetArea: Number(details?.carpetArea ?? 500),
       superArea: details?.superArea ? Number(details.superArea) : undefined,
       floor: details?.floor ?? 1,
       totalFloors: details?.totalFloors ?? 1,
       facing: details?.facing || undefined,
       address: address?.fullAddress || '',
       locality: localityName,
-      city: 'Jaipur',
+      city: cityName,
       pincode: address?.pincode || '302001',
-      state: address?.state || 'Rajasthan',
+      state: nagpurPincode ? 'Maharashtra' : address?.state || 'Rajasthan',
       landmark: address?.landmark || undefined,
       lat: address?.latitude ? Number(address.latitude) : 26.9124,
       lng: address?.longitude ? Number(address.longitude) : 75.7873,
       rent: Number(terms?.rent || 10000),
-      deposit: terms?.depositAmount ? Number(terms.depositAmount) : Number(terms?.rent || 10000),
+      deposit: terms?.depositAmount != null ? Number(terms.depositAmount) : Number(terms?.rent || 10000),
       maintenanceCharges: terms?.maintenanceAmount ? Number(terms.maintenanceAmount) : 0,
       waterCharges: terms?.waterType || 'Included',
       electricityCharges: terms?.electricityType || 'As per meter',
@@ -195,7 +278,8 @@ export class PropertyRepository {
       preferredTenants: terms?.preferredTenants || 'Any',
       availableFrom: terms?.availableFrom ? String(terms.availableFrom).substring(0, 10) : new Date().toISOString().substring(0, 10),
       ageOfPropertyYears: details?.ageOfPropertyYears ?? 0,
-      images: images.length > 0 ? images : ['/placeholder.jpg'],
+      images,
+      videoUrl: propRow.videoUrl ?? undefined,
       landlordId: landlord?.legacyId || landlord?.id || propRow.landlordId,
       landlordName: landlord?.name || 'Owner',
       landlordPhone: landlord?.phone || '',
@@ -220,7 +304,7 @@ export class PropertyRepository {
       createdAt: propRow.createdAt ? new Date(propRow.createdAt).toISOString() : new Date().toISOString(),
       updatedAt: propRow.updatedAt ? new Date(propRow.updatedAt).toISOString() : new Date().toISOString(),
       auditHistory,
-      verification: (idDoc || ownDoc) ? {
+      verification: propRow.verification ?? ((idDoc || ownDoc) ? {
         identityDocType: idDoc?.docType || '',
         identityDocOtherName: idDoc?.docOtherName || '',
         identityDoc: idDoc?.legacyHandle ? {
@@ -245,7 +329,7 @@ export class PropertyRepository {
         identitySkipReasonOther: idDoc?.skipReasonOther || '',
         addressSkipReason: ownDoc?.skipReason || '',
         addressSkipReasonOther: ownDoc?.skipReasonOther || '',
-      } : undefined,
+      } : undefined),
     };
   }
 
@@ -439,7 +523,6 @@ export class PropertyRepository {
     propertyData: Omit<Property, 'id' | 'createdAt' | 'updatedAt' | 'views' | 'enquiriesCount' | 'rating' | 'reviewsCount'>
   ): Promise<Property> {
     const db = await getDb();
-    const JAIPUR_CITY_ID = '00000000-0000-0000-0000-000000000001';
 
     // Resolve Landlord UUID
     const userRow = (await db
@@ -461,24 +544,6 @@ export class PropertyRepository {
     const propUuid = deterministicUuid('vassgo:property', listingCode);
     const slug = `${slugify(propertyData.title || 'property')}-${listingCode.toLowerCase()}`;
 
-    // Resolve locality
-    const locName = propertyData.locality?.trim() || 'Vaishali Nagar';
-    const locSlug = slugify(locName);
-    let locRow = (await db.select().from(schema.localities).where(eq(schema.localities.slug, locSlug)).limit(1))[0];
-
-    if (!locRow) {
-      const newLocId = deterministicUuid('vassgo:locality', locSlug);
-      await db.insert(schema.localities).values({
-        id: newLocId,
-        cityId: JAIPUR_CITY_ID,
-        name: locName,
-        slug: locSlug,
-        pincodes: propertyData.pincode ? [propertyData.pincode] : ['302001'],
-        isActive: true,
-      }).onConflictDoNothing();
-      locRow = { id: newLocId } as any;
-    }
-
     await db.transaction(async (tx: any) => {
       // 1. Properties
       await tx.insert(schema.properties).values({
@@ -488,6 +553,8 @@ export class PropertyRepository {
         landlordId: landlordUuid,
         title: propertyData.title,
         description: propertyData.description || '',
+        verification: propertyData.verification,
+        videoUrl: propertyData.videoUrl,
         status: propertyData.status || 'pending',
         isOwner: propertyData.isOwner ?? true,
         landlordVerified: propertyData.landlordVerified ?? false,
@@ -503,14 +570,15 @@ export class PropertyRepository {
         source: 'runtime_creation',
       });
 
+      const pincode = propertyData.pincode || '302001';
+      const location = await resolveLocation(tx, propertyData.locality?.trim() || 'Vaishali Nagar', pincode);
+
       // 3. Address
       await tx.insert(schema.propertyAddresses).values({
         propertyId: propUuid,
         fullAddress: propertyData.address || '',
-        cityId: JAIPUR_CITY_ID,
-        localityId: locRow.id,
-        pincode: propertyData.pincode || '302001',
-        state: propertyData.state || 'Rajasthan',
+        ...location,
+        pincode,
         landmark: propertyData.landmark || null,
         latitude: propertyData.lat ? String(propertyData.lat) : null,
         longitude: propertyData.lng ? String(propertyData.lng) : null,
@@ -523,7 +591,7 @@ export class PropertyRepository {
         bhk: propertyData.bhk ?? 1,
         bathrooms: propertyData.bathrooms ?? 1,
         balconies: propertyData.balconies ?? 0,
-        carpetArea: String(propertyData.carpetArea || 500),
+        carpetArea: String(propertyData.carpetArea ?? 500),
         superArea: propertyData.superArea ? String(propertyData.superArea) : null,
         floor: propertyData.floor ?? 1,
         totalFloors: propertyData.totalFloors ?? 1,
@@ -537,8 +605,8 @@ export class PropertyRepository {
       await tx.insert(schema.propertyTerms).values({
         propertyId: propUuid,
         rent: String(propertyData.rent || 10000),
-        depositType: propertyData.deposit ? 'Fixed' : '1 Month',
-        depositAmount: propertyData.deposit ? String(propertyData.deposit) : null,
+        depositType: propertyData.deposit != null ? 'Fixed' : '1 Month',
+        depositAmount: propertyData.deposit != null ? String(propertyData.deposit) : null,
         maintenanceType: propertyData.maintenanceCharges ? 'Fixed' : 'Included in rent',
         maintenanceAmount: propertyData.maintenanceCharges ? String(propertyData.maintenanceCharges) : null,
         waterType: propertyData.waterCharges || 'Included',
@@ -548,51 +616,7 @@ export class PropertyRepository {
         availableFrom: propertyData.availableFrom ? propertyData.availableFrom.substring(0, 10) : new Date().toISOString().substring(0, 10),
       });
 
-      // 6. Media
-      if (Array.isArray(propertyData.images)) {
-        let order = 0;
-        let coverAssetId: string | null = null;
-        for (const imgUrl of propertyData.images) {
-          const assetUuid = deterministicUuid('vassgo:asset', `${propUuid}:${imgUrl}`);
-          await tx.insert(schema.mediaAssets).values({
-            id: assetUuid,
-            ownerId: landlordUuid,
-            purpose: 'property_photo',
-            visibility: 'public',
-            filename: 'photo.jpg',
-            mimeType: 'image/jpeg',
-            byteSize: 100000,
-            lifecycleState: 'ready',
-          }).onConflictDoNothing();
-
-          await tx.insert(schema.assetLocations).values({
-            assetId: assetUuid,
-            provider: 'local',
-            storageKey: imgUrl,
-            publicId: imgUrl,
-            isPrimary: true,
-          }).onConflictDoNothing();
-
-          await tx.insert(schema.propertyMedia).values({
-            propertyId: propUuid,
-            assetId: assetUuid,
-            sortOrder: order,
-            roomLabel: order === 0 ? 'Living Room' : `Photo ${order + 1}`,
-          }).onConflictDoNothing({
-            target: [schema.propertyMedia.propertyId, schema.propertyMedia.assetId],
-          });
-
-          if (order === 0) coverAssetId = assetUuid;
-          order++;
-        }
-
-        if (coverAssetId) {
-          await tx.insert(schema.propertyCoverMedia).values({
-            propertyId: propUuid,
-            assetId: coverAssetId,
-          }).onConflictDoNothing();
-        }
-      }
+      await writePropertyPhotos(tx, propUuid, landlordUuid, propertyData.images ?? []);
 
       // Initial audit event
       await tx.insert(schema.propertyStatusHistory).values({
@@ -614,32 +638,60 @@ export class PropertyRepository {
     const propRow = (await db
       .select()
       .from(schema.properties)
-      .where(matchProperty(id))
+      .where(matchProperty(existing.id))
       .limit(1))[0];
 
     if (!propRow) return null;
     const propId = propRow.id;
 
     await db.transaction(async (tx: any) => {
-      // Concurrency OCC: increment version
-      const patch: any = {
-        version: propRow.version + 1,
+      const patch = {
+        version: sql`${schema.properties.version} + 1`,
         updatedAt: new Date(),
+        title: updates.title,
+        description: updates.description,
+        verification: updates.verification,
+        videoUrl: updates.videoUrl === undefined ? undefined : updates.videoUrl || null,
+        status: updates.status,
+        isAvailable: updates.isAvailable,
+        rejectionReason: updates.rejectionReason,
+        rejectionReasonCode: updates.rejectionReasonCode,
       };
-
-      if (updates.title !== undefined) patch.title = updates.title;
-      if (updates.description !== undefined) patch.description = updates.description;
-      if (updates.status !== undefined) patch.status = updates.status;
-      if (updates.isAvailable !== undefined) patch.isAvailable = updates.isAvailable;
-      if (updates.rejectionReason !== undefined) patch.rejectionReason = updates.rejectionReason;
-      if (updates.rejectionReasonCode !== undefined) patch.rejectionReasonCode = updates.rejectionReasonCode;
 
       await tx.update(schema.properties).set(patch).where(eq(schema.properties.id, propId));
 
+      if (updates.images !== undefined) {
+        await tx.delete(schema.propertyCoverMedia).where(eq(schema.propertyCoverMedia.propertyId, propId));
+        await tx.delete(schema.propertyMedia).where(eq(schema.propertyMedia.propertyId, propId));
+        await writePropertyPhotos(tx, propId, propRow.landlordId, updates.images);
+      }
+
+      const details = {
+        propertyType: updates.propertyType, bhk: updates.bhk, bathrooms: updates.bathrooms,
+        carpetArea: updates.carpetArea === undefined ? undefined : String(updates.carpetArea),
+        furnishing: updates.furnishing, floor: updates.floor, totalFloors: updates.totalFloors,
+        balconies: updates.balconies, facing: updates.facing, parking: updates.parking,
+      };
+      if (Object.values(details).some((value) => value !== undefined)) {
+        await tx.update(schema.propertyDetails).set(details).where(eq(schema.propertyDetails.propertyId, propId));
+      }
+
+      if (updates.address !== undefined || updates.locality !== undefined || updates.pincode !== undefined || updates.landmark !== undefined) {
+        const pincode = updates.pincode ?? existing.pincode;
+        const location = updates.locality !== undefined || updates.pincode !== undefined
+          ? await resolveLocation(tx, updates.locality ?? existing.locality, pincode)
+          : {};
+        await tx.update(schema.propertyAddresses).set({
+          ...location, pincode: updates.pincode, fullAddress: updates.address, landmark: updates.landmark,
+        }).where(eq(schema.propertyAddresses.propertyId, propId));
+      }
+
       // Update terms if provided
-      if (updates.rent !== undefined || updates.deposit !== undefined || updates.maintenanceCharges !== undefined) {
+      if (updates.rent !== undefined || updates.deposit !== undefined || updates.maintenanceCharges !== undefined || updates.preferredTenants !== undefined) {
         await tx.update(schema.propertyTerms).set({
           rent: updates.rent !== undefined ? String(updates.rent) : undefined,
+          preferredTenants: updates.preferredTenants,
+          depositType: updates.deposit === undefined ? undefined : 'Fixed',
           depositAmount: updates.deposit !== undefined ? String(updates.deposit) : undefined,
           maintenanceAmount: updates.maintenanceCharges !== undefined ? String(updates.maintenanceCharges) : undefined,
           updatedAt: new Date(),

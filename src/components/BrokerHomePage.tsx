@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import Link from "next/link";
 import {
   Building2,
@@ -16,6 +16,8 @@ import {
   Compass,
   ExternalLink,
   Search,
+  ChevronLeft,
+  ChevronRight,
 } from "lucide-react";
 import VassgoLogo from "@/components/VassgoLogo";
 import {
@@ -29,6 +31,7 @@ import {
   buildWhatsAppUrl,
 } from "@/lib/site";
 import { NAGPUR_LOCALITIES } from "@/lib/utils";
+import { useDemoPropertyPhotos } from "@/lib/useDemoPropertyPhotos";
 
 type SchemeCategory = "All" | "Flats & Apartments" | "Plots & Layouts" | "Commercial" | "Independent House";
 
@@ -43,6 +46,7 @@ interface NagpurScheme {
   status: string;
   highlights: string[];
   image: string;
+  images?: string[];
   description?: string;
 }
 
@@ -120,6 +124,103 @@ const NAGPUR_SCHEMES: NagpurScheme[] = [
       "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900&q=80&auto=format&fit=crop",
   },
 ];
+
+function SchemeCardPhotos({ scheme, href }: { scheme: NagpurScheme; href: string }) {
+  const demoPhotos = useDemoPropertyPhotos(scheme.category, scheme.id);
+  const photos = demoPhotos ?? Array.from(new Set([scheme.image, ...(scheme.images ?? [])].filter(Boolean)));
+  const [photoIndex, setPhotoIndex] = useState(0);
+  const activeIndex = Math.min(photoIndex, photos.length - 1);
+  const hasMultiplePhotos = photos.length > 1;
+  const touchStart = useRef<{ x: number; y: number } | null>(null);
+
+  function movePhoto(direction: number) {
+    setPhotoIndex((index) => (Math.min(index, photos.length - 1) + direction + photos.length) % photos.length);
+  }
+
+  return (
+    <div
+      className={`relative h-52 overflow-hidden bg-[#EAF6F7]${hasMultiplePhotos ? " touch-pan-y" : ""}`}
+      onTouchStart={hasMultiplePhotos ? (event) => {
+        const touch = event.touches[0];
+        touchStart.current = event.touches.length === 1 ? { x: touch.clientX, y: touch.clientY } : null;
+      } : undefined}
+      onTouchEnd={hasMultiplePhotos ? (event) => {
+        const start = touchStart.current;
+        touchStart.current = null;
+        if (!start) return;
+
+        const touch = event.changedTouches[0];
+        const dx = start.x - touch.clientX;
+        const dy = start.y - touch.clientY;
+        if (Math.abs(dx) > 35 && Math.abs(dx) > Math.abs(dy)) {
+          event.preventDefault();
+          movePhoto(dx > 0 ? 1 : -1);
+        }
+      } : undefined}
+      onTouchCancel={() => { touchStart.current = null; }}
+    >
+      <Link href={href} className="group relative block h-full">
+        <img
+          src={photos[activeIndex] ?? scheme.image}
+          alt={`${scheme.title} in ${scheme.locality}`}
+          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+          loading="lazy"
+        />
+        <div className="absolute top-3 left-3 flex items-center gap-1.5">
+          <span className="px-2.5 py-1 rounded-full bg-[#343434]/90 text-white text-[10px] font-black uppercase tracking-wider">
+            {scheme.category}
+          </span>
+          <span className="px-2.5 py-1 rounded-full bg-[#51A7B0] text-white text-[10px] font-black uppercase tracking-wider">
+            {scheme.status}
+          </span>
+        </div>
+      </Link>
+
+      {demoPhotos && (
+        <span className="pointer-events-none absolute bottom-2 right-2 rounded-full bg-black/60 px-2 py-1 text-[10px] font-bold text-white">
+          Demo photos
+        </span>
+      )}
+
+      {hasMultiplePhotos && (
+        <>
+          <button
+            type="button"
+            aria-label="Previous photo"
+            onClick={() => movePhoto(-1)}
+            className="absolute left-2 top-1/2 -translate-y-1/2 grid size-9 place-items-center rounded-full bg-black/50 text-white hover:bg-black/70"
+          >
+            <ChevronLeft size={17} />
+          </button>
+          <button
+            type="button"
+            aria-label="Next photo"
+            onClick={() => movePhoto(1)}
+            className="absolute right-2 top-1/2 -translate-y-1/2 grid size-9 place-items-center rounded-full bg-black/50 text-white hover:bg-black/70"
+          >
+            <ChevronRight size={17} />
+          </button>
+          <div className="absolute inset-x-2 bottom-2 flex justify-center pointer-events-none">
+            <div className="pointer-events-auto flex flex-wrap justify-center rounded-2xl bg-black/50 px-1">
+              {photos.map((photo, index) => (
+                <button
+                  key={photo}
+                  type="button"
+                  aria-label={`Show photo ${index + 1} of ${photos.length}`}
+                  aria-current={index === activeIndex ? "true" : undefined}
+                  onClick={() => setPhotoIndex(index)}
+                  className="grid size-6 place-items-center"
+                >
+                  <span className={`h-1.5 rounded-full ${index === activeIndex ? "w-3 bg-white" : "w-1.5 bg-white/60"}`} />
+                </button>
+              ))}
+            </div>
+          </div>
+        </>
+      )}
+    </div>
+  );
+}
 
 export default function BrokerHomePage() {
   const [selectedCategory, setSelectedCategory] = useState<SchemeCategory>("All");
@@ -502,22 +603,7 @@ export default function BrokerHomePage() {
                 className="card-heritage-hover overflow-hidden flex flex-col justify-between"
               >
                 <div>
-                  <Link href={detailHref} className="block relative h-52 bg-[#EAF6F7] overflow-hidden group">
-                    <img
-                      src={scheme.image}
-                      alt={`${scheme.title} in ${scheme.locality}`}
-                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                      loading="lazy"
-                    />
-                    <div className="absolute top-3 left-3 flex items-center gap-1.5">
-                      <span className="px-2.5 py-1 rounded-full bg-[#343434]/90 text-white text-[10px] font-black uppercase tracking-wider">
-                        {scheme.category}
-                      </span>
-                      <span className="px-2.5 py-1 rounded-full bg-[#51A7B0] text-white text-[10px] font-black uppercase tracking-wider">
-                        {scheme.status}
-                      </span>
-                    </div>
-                  </Link>
+                  <SchemeCardPhotos scheme={scheme} href={detailHref} />
 
                   <div className="p-5 space-y-3">
                     <div>

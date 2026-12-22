@@ -173,6 +173,12 @@ async function runInitialMigrationsIfPending(client: PGlite): Promise<void> {
   } catch {
     // Ignore if table doesn't exist yet
   }
+
+  await client.exec(`
+    ALTER TABLE IF EXISTS app.properties
+      ADD COLUMN IF NOT EXISTS verification jsonb,
+      ADD COLUMN IF NOT EXISTS video_url text;
+  `);
 }
 
 export { schema };

@@ -1,5 +1,4 @@
 import { NextRequest, NextResponse } from "next/server";
-import { isApprovedJaipurPincode } from "@/lib/jaipur-localities";
 import {
   FLOOR_EXCEEDS_TOTAL_MESSAGE,
   PROPERTY_FLOOR_INVALID_MESSAGE,
@@ -21,8 +20,16 @@ import {
   verificationDocumentRefs,
   withAuthoritativeDocuments,
 } from "@/lib/verification-documents";
-import { SearchFilters, User } from "@/types";
-import { MAX_PHOTO_COUNT } from "@/lib/upload-limits";
+import { PropertyType, SearchFilters, User } from "@/types";
+import {
+  isValidPropertyType,
+  isValidServicePincode,
+  normalizeFurnishingStatus,
+  parseNonNegativeNumber,
+  parsePositiveNumber,
+  parseWholeNumber,
+  validatePropertyImages,
+} from "@/lib/property-validation";
 
 export async function GET(req: NextRequest) {
   const startTime = performance.now();
@@ -160,8 +167,8 @@ export async function GET(req: NextRequest) {
     res.headers.set("Server-Timing", `db;dur=${duration}`);
     return res;
   } catch (err: unknown) {
-    const message = err instanceof Error ? err.message : "Failed to fetch properties";
-    return NextResponse.json({ error: message }, { status: 500 });
+    console.error("Properties fetch error:", err);
+    return NextResponse.json({ error: "Failed to fetch properties" }, { status: 500 });
   }
 }
 
@@ -182,6 +189,10 @@ export async function POST(req: NextRequest) {
       );
     }
 
+    if (!body || typeof body !== "object" || Array.isArray(body)) {
+      return NextResponse.json({ error: "Invalid property details." }, { status: 400 });
+    }
+
     // ── AUTHENTICATION: valid user session OR verified Admin session ──
     const audience = requestAudience(req);
     const sessionUserId = audience.userId;
@@ -193,7 +204,7 @@ export async function POST(req: NextRequest) {
       );
     }
 
-    let landlordUser: User | null = sessionUserId ? await db.getUserById(sessionUserId) : null;
+    const landlordUser: User | null = sessionUserId ? await db.getUserById(sessionUserId) : null;
     if (sessionUserId && !landlordUser && !audience.isAdmin) {
       return NextResponse.json(
         { error: "Invalid session or user account not found. Please sign in again." },
@@ -209,7 +220,10 @@ export async function POST(req: NextRequest) {
     }
 
     // Required fields validation (defaulting owner identity from verified session when omitted)
-    const { title, address, rent, deposit, propertyType, bhk } = body;
+    const { bhk } = body;
+    const trimmedTitle = typeof body.title === "string" ? body.title.trim() : "";
+    const trimmedAddress = typeof body.address === "string" ? body.address.trim() : "";
+    const trimmedPropertyType = typeof body.propertyType === "string" ? body.propertyType.trim() : "";
     const resolvedLandlordName = String(
       body.landlordName || landlordUser?.name || audience.adminIdentity?.name || "Property Clinic"
     ).trim();
@@ -217,9 +231,74 @@ export async function POST(req: NextRequest) {
       body.landlordPhone || landlordUser?.phone || "9325586151"
     ).trim();
 
-    if (!title || !address || !rent || !propertyType || !resolvedLandlordName || !resolvedLandlordPhone) {
+    if (!trimmedTitle || !trimmedAddress || !trimmedPropertyType || !resolvedLandlordName || !resolvedLandlordPhone) {
       return NextResponse.json(
-        { error: "Missing required property fields (Title, Address, Rent, Property Type, Landlord Contact)" },
+        { error: "Missing required property fields (Title, Address, Property Type, Landlord Contact)." },
+        { status: 400 }
+      );
+    }
+
+    if (!isValidPropertyType(trimmedPropertyType)) {
+      return NextResponse.json(
+        { error: "Please select a valid property type.", code: "INVALID_PROPERTY_TYPE" },
+        { status: 400 }
+      );
+    }
+
+    const parsedRent = parsePositiveNumber(body.rent);
+    if (parsedRent === null) {
+      return NextResponse.json(
+        { error: "Monthly rent must be a valid number greater than 0.", code: "INVALID_RENT" },
+        { status: 400 }
+      );
+    }
+
+    const hasDeposit = body.deposit !== undefined && body.deposit !== null && body.deposit !== "";
+    const parsedDeposit = hasDeposit ? parseNonNegativeNumber(body.deposit) : 0;
+    if (parsedDeposit === null) {
+      return NextResponse.json(
+        { error: "Security deposit must be 0 or a valid positive number.", code: "INVALID_DEPOSIT" },
+        { status: 400 }
+      );
+    }
+
+    const hasMaintenance =
+      body.maintenanceCharges !== undefined && body.maintenanceCharges !== null && body.maintenanceCharges !== "";
+    const parsedMaintenance = hasMaintenance ? parseNonNegativeNumber(body.maintenanceCharges) : 0;
+    if (parsedMaintenance === null) {
+      return NextResponse.json(
+        { error: "Maintenance charges must be 0 or a valid positive number.", code: "INVALID_MAINTENANCE" },
+        { status: 400 }
+      );
+    }
+
+    const hasCarpetArea =
+      body.carpetArea !== undefined && body.carpetArea !== null && body.carpetArea !== "";
+    const parsedCarpetArea = hasCarpetArea ? parseNonNegativeNumber(body.carpetArea) : 0;
+    if (parsedCarpetArea === null) {
+      return NextResponse.json(
+        { error: "Carpet area must be 0 or a valid positive number.", code: "INVALID_CARPET_AREA" },
+        { status: 400 }
+      );
+    }
+
+    const hasBathrooms =
+      body.bathrooms !== undefined && body.bathrooms !== null && body.bathrooms !== "";
+    const finalBathrooms = hasBathrooms ? parseWholeNumber(body.bathrooms, 1) : 1;
+    if (finalBathrooms === null) {
+      return NextResponse.json(
+        { error: "Bathrooms must be a whole number of at least 1.", code: "INVALID_BATHROOMS" },
+        { status: 400 }
+      );
+    }
+
+    const normalizedFurnishing =
+      body.furnishing !== undefined && body.furnishing !== null && body.furnishing !== ""
+        ? normalizeFurnishingStatus(body.furnishing)
+        : "Unfurnished";
+    if (normalizedFurnishing === null) {
+      return NextResponse.json(
+        { error: "Please select a valid furnishing status.", code: "INVALID_FURNISHING" },
         { status: 400 }
       );
     }
@@ -246,27 +325,6 @@ export async function POST(req: NextRequest) {
         landlordId = createdOwner.id;
       }
     }
-
-    // Strictly parse deposit (never replace 0 with rent * 2)
-    const parsedDeposit =
-      deposit !== undefined && deposit !== null && deposit !== "" && !isNaN(Number(deposit))
-        ? Number(deposit)
-        : 0;
-
-    // Strictly parse maintenance charges
-    const parsedMaintenance =
-      body.maintenanceCharges !== undefined && body.maintenanceCharges !== null && body.maintenanceCharges !== "" && !isNaN(Number(body.maintenanceCharges))
-        ? Number(body.maintenanceCharges)
-        : 0;
-
-    // Strictly parse rent
-    const parsedRent = !isNaN(Number(rent)) ? Number(rent) : 0;
-
-    // Strictly parse carpet area
-    const parsedCarpetArea =
-      body.carpetArea !== undefined && body.carpetArea !== null && body.carpetArea !== "" && !isNaN(Number(body.carpetArea))
-        ? Number(body.carpetArea)
-        : 0;
 
     // Strictly parse floors
     const parsedFloor =
@@ -310,38 +368,21 @@ export async function POST(req: NextRequest) {
       );
     }
 
-    // Strictly parse images (never inject mock Unsplash photos).
-    // Only stored-file REFERENCES are accepted here. Inline base64 `data:` URLs
-    // are rejected: they bloat every record by megabytes, and photos must go
-    // through /api/upload so they are size- and type-validated first.
-    const rawImages = Array.isArray(body.images) ? body.images : [];
-    if (rawImages.some((img: unknown) => typeof img === "string" && img.startsWith("data:"))) {
+    // Strictly parse images (never inject mock Unsplash photos or accept inline data: URIs).
+    const imageCheck = body.images === undefined ? { ok: true as const, images: [] } : validatePropertyImages(body.images);
+    if (!imageCheck.ok) {
       return NextResponse.json(
-        {
-          error:
-            "Property photos must be uploaded before submitting. Please go back to the Photos step and re-attach your images.",
-          code: "INLINE_IMAGE_REJECTED",
-        },
+        { error: imageCheck.error, code: imageCheck.code },
         { status: 400 }
       );
     }
-
-    const parsedImages = rawImages.filter(
-      (img: unknown): img is string => typeof img === "string" && img.trim().length > 0
-    );
-
-    if (parsedImages.length > MAX_PHOTO_COUNT) {
-      return NextResponse.json(
-        { error: `A listing can have at most ${MAX_PHOTO_COUNT} photos.` },
-        { status: 400 }
-      );
-    }
+    const parsedImages = imageCheck.images;
 
     // ── LOCATION ──
     // Accept verified Nagpur (440xxx / 441xxx) or Jaipur service-area PIN codes.
     const submittedPincode = typeof body.pincode === "string" ? body.pincode.trim() : "";
     const isNagpurPincode = /^44[01]\d{3}$/.test(submittedPincode);
-    if (!isNagpurPincode && !isApprovedJaipurPincode(submittedPincode)) {
+    if (!isValidServicePincode(submittedPincode)) {
       return NextResponse.json(
         {
           error:
@@ -378,20 +419,29 @@ export async function POST(req: NextRequest) {
     const parsedAmenities = Array.isArray(body.amenities) ? body.amenities : [];
 
     const isLockedOneUnit =
-      body.propertyType === "Single Room" ||
-      body.propertyType === "1 RK / Studio" ||
-      body.propertyType === "PG / Co-living";
+      trimmedPropertyType === "Single Room" ||
+      trimmedPropertyType === "1 RK / Studio" ||
+      trimmedPropertyType === "PG / Co-living";
+
+    if (!isLockedOneUnit && bhk !== undefined && bhk !== null && bhk !== "") {
+      if (parseWholeNumber(bhk, 0) === null) {
+        return NextResponse.json(
+          { error: "BHK must be a whole number of 0 or greater.", code: "INVALID_BHK" },
+          { status: 400 }
+        );
+      }
+    }
+
     const finalBhk = isLockedOneUnit ? 1 : Number(bhk) >= 0 ? Number(bhk) : 1;
     const finalBhkLabel =
       body.bhkLabel ||
-      (body.propertyType === "Single Room"
+      (trimmedPropertyType === "Single Room"
         ? "1 Room"
-        : body.propertyType === "1 RK / Studio"
+        : trimmedPropertyType === "1 RK / Studio"
         ? "1 RK"
-        : body.propertyType === "PG / Co-living"
+        : trimmedPropertyType === "PG / Co-living"
         ? "PG"
         : `${finalBhk} BHK`);
-    const finalBathrooms = Number(body.bathrooms) || 1;
 
     // ── VERIFICATION DOCUMENTS ──
     // The payload may only carry opaque document ids. `normalise` throws away
@@ -485,9 +535,9 @@ export async function POST(req: NextRequest) {
     }
 
     const newProperty = await db.createProperty({
-      title: body.title.trim(),
-      description: body.description ? body.description.trim() : "",
-      propertyType: body.propertyType,
+      title: trimmedTitle,
+      description: typeof body.description === "string" ? body.description.trim() : "",
+      propertyType: trimmedPropertyType as PropertyType,
       bhk: finalBhk,
       bhkLabel: finalBhkLabel,
       bathrooms: finalBathrooms,
@@ -499,12 +549,12 @@ export async function POST(req: NextRequest) {
       floorLabel: typeof body.floorLabel === "string" ? body.floorLabel.trim() : undefined,
       totalFloors: parsedTotalFloors,
       facing: body.facing === "Don't know" ? "" : body.facing || "",
-      address: body.address.trim(),
+      address: trimmedAddress,
       locality: (body.locality || "South Ambazari Road").trim(),
-      city: isNagpurPincode ? "Nagpur" : String(body.city || "Nagpur"),
+      city: isNagpurPincode ? "Nagpur" : "Jaipur",
       pincode: submittedPincode,
-      state: isNagpurPincode ? "Maharashtra" : String(body.state || "Maharashtra"),
-      landmark: body.landmark ? body.landmark.trim() : "",
+      state: isNagpurPincode ? "Maharashtra" : "Rajasthan",
+      landmark: typeof body.landmark === "string" ? body.landmark.trim() : "",
       lat: body.lat ?? body.latitude ?? (isNagpurPincode ? 21.1249 : 26.9124),
       lng: body.lng ?? body.longitude ?? (isNagpurPincode ? 79.0558 : 75.7873),
       rent: parsedRent,
@@ -513,7 +563,7 @@ export async function POST(req: NextRequest) {
       waterCharges: body.waterCharges || "Included in Rent (Free)",
       electricityCharges: body.electricityCharges || "As per Sub-Meter (e.g. ₹8 - ₹10/unit)",
       negotiable: Boolean(body.negotiable),
-      furnishing: body.furnishing || "Unfurnished",
+      furnishing: normalizedFurnishing,
       amenities: parsedAmenities,
       parking: body.parking || "None",
       preferredTenants: body.preferredTenants || "Any",
@@ -529,7 +579,7 @@ export async function POST(req: NextRequest) {
       landlordId,
       landlordName: resolvedLandlordName,
       landlordPhone: resolvedLandlordPhone,
-      landlordEmail: body.landlordEmail && body.landlordEmail.trim() ? body.landlordEmail.trim().toLowerCase() : "",
+      landlordEmail: typeof body.landlordEmail === "string" && body.landlordEmail.trim() ? body.landlordEmail.trim().toLowerCase() : "",
       // Server-authoritative: an owner cannot mark themselves verified; admins may publish directly.
       landlordVerified: Boolean(audience.isAdmin || landlordUser?.verifiedLandlord || landlordUser?.kycStatus === "verified"),
       submissionKey: submissionKey || undefined,

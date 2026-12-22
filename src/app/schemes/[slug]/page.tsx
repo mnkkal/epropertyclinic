@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import RelatedPropertyVideos from "@/components/RelatedPropertyVideos";
 import {
   MapPin,
   CheckCircle2,
@@ -316,6 +318,14 @@ export default async function SaleSchemeLandingPage({
               )}
             </div>
           )}
+
+          <Suspense fallback={null}>
+            <RelatedPropertyVideos
+              category={scheme.category}
+              locality={scheme.locality}
+              walkthroughId={ytEmbed?.split("/").pop()}
+            />
+          </Suspense>
 
           {/* Overview & Highlights */}
           <div className="card-heritage p-6 space-y-4">

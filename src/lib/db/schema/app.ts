@@ -18,6 +18,7 @@ import {
   index,
 } from 'drizzle-orm/pg-core';
 import { sql } from 'drizzle-orm';
+import type { PropertyVerification } from '@/types';
 
 export const appSchema = pgSchema('app');
 
@@ -158,6 +159,8 @@ export const properties = appSchema.table(
     landlordId: uuid('landlord_id').notNull().references(() => users.id, { onDelete: 'restrict' }),
     title: varchar('title', { length: 255 }).notNull(),
     description: text('description').notNull().default(''),
+    verification: jsonb('verification').$type<PropertyVerification>(),
+    videoUrl: text('video_url'),
     status: varchar('status', { length: 20 }).notNull().default('pending'),
     isOwner: boolean('is_owner').notNull().default(true),
     landlordVerified: boolean('landlord_verified').notNull().default(false),
