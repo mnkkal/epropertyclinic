@@ -1,3 +1,4 @@
+import { isValidPropertyType, isValidServicePincode, normalizeFurnishingStatus, parseNonNegativeNumber, parsePositiveNumber, parseWholeNumber, validatePropertyImages } from "@/lib/property-validation";
 import { NextRequest, NextResponse } from "next/server";
 import { db } from "@/lib/server-db";
 import { propertyForAudience, canAudienceAccessProperty } from "@/lib/property-privacy";
@@ -48,8 +49,8 @@ export async function GET(
     res.headers.set("Server-Timing", `db;dur=${duration}`);
     return res;
   } catch (err: unknown) {
-    const message = err instanceof Error ? err.message : "Failed to fetch property";
-    return NextResponse.json({ error: message }, { status: 500 });
+    console.error("Failed to fetch property", err);
+    return NextResponse.json({ error: "Failed to fetch property" }, { status: 500 });
   }
 }
 
@@ -133,7 +134,59 @@ export async function PUT(
       );
     }
 
-    const body = await req.json();
+    const body = await req.json().catch(() => null);
+    if (!body || typeof body !== "object" || Array.isArray(body)) {
+      return NextResponse.json({ error: "Invalid property details." }, { status: 400 });
+    }
+
+    for (const field of ["title", "address", "locality"] as const) {
+      if (field in body && (typeof body[field] !== "string" || !body[field].trim())) {
+        return NextResponse.json({ error: `Enter a valid ${field}.` }, { status: 400 });
+      }
+      if (field in body) body[field] = body[field].trim();
+    }
+
+    const numericFields = [
+      ["rent", parsePositiveNumber],
+      ["deposit", parseNonNegativeNumber],
+      ["maintenanceCharges", parseNonNegativeNumber],
+      ["carpetArea", parseNonNegativeNumber],
+      ["bhk", (value: unknown) => parseWholeNumber(value, 0)],
+      ["bathrooms", (value: unknown) => parseWholeNumber(value, 1)],
+    ] as const;
+    for (const [field, parse] of numericFields) {
+      if (!(field in body)) continue;
+      const value = parse(body[field]);
+      if (value === null) return NextResponse.json({ error: `Enter a valid ${field}.` }, { status: 400 });
+      body[field] = value;
+    }
+    if ("propertyType" in body) {
+      if (!isValidPropertyType(body.propertyType)) {
+        return NextResponse.json({ error: "Select a valid property type." }, { status: 400 });
+      }
+      body.propertyType = body.propertyType.trim();
+    }
+    if ("furnishing" in body) {
+      body.furnishing = normalizeFurnishingStatus(body.furnishing);
+      if (!body.furnishing) return NextResponse.json({ error: "Select a valid furnishing status." }, { status: 400 });
+    }
+    if ("pincode" in body) {
+      if (!isValidServicePincode(body.pincode)) {
+        return NextResponse.json({ error: "Enter a PIN code in the service area." }, { status: 400 });
+      }
+      body.pincode = body.pincode.trim();
+    }
+    if ("images" in body) {
+      const images = validatePropertyImages(body.images);
+      if (!images.ok) return NextResponse.json({ error: images.error, code: images.code }, { status: 400 });
+      body.images = images.images;
+    }
+    if ("videoUrl" in body) {
+      if (typeof body.videoUrl !== "string") {
+        return NextResponse.json({ error: "Enter a valid video URL." }, { status: 400 });
+      }
+      body.videoUrl = body.videoUrl.trim();
+    }
 
     // ── FLOORS ──
     // The same rule the form and POST apply, re-checked on edits — but only
@@ -272,8 +325,8 @@ export async function PUT(
 
     return NextResponse.json({ success: true, property: updated });
   } catch (err: unknown) {
-    const message = err instanceof Error ? err.message : "Failed to update property";
-    return NextResponse.json({ error: message }, { status: 500 });
+    console.error("Failed to update property", err);
+    return NextResponse.json({ error: "Failed to update property" }, { status: 500 });
   }
 }
 
@@ -356,7 +409,7 @@ export async function DELETE(
 
     return NextResponse.json({ success: true, message: "Property removed successfully" });
   } catch (err: unknown) {
-    const message = err instanceof Error ? err.message : "Failed to delete property";
-    return NextResponse.json({ error: message }, { status: 500 });
+    console.error("Failed to delete property", err);
+    return NextResponse.json({ error: "Failed to delete property" }, { status: 500 });
   }
 }

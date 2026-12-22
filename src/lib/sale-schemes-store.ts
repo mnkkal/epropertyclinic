@@ -2,6 +2,8 @@ import crypto from "node:crypto";
 import { getDb } from "@/lib/db/client";
 import { sql } from "drizzle-orm";
 
+const DEFAULT_SCHEME_IMAGE = "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=900&q=80&auto=format&fit=crop";
+
 export interface SaleSchemeFaq {
   q: string;
   a: string;
@@ -385,8 +387,7 @@ export async function createSaleScheme(input: Record<string, unknown>): Promise<
     rawImages.length > 0
       ? rawImages
       : [
-          singleImage ||
-            "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=900&q=80&auto=format&fit=crop",
+          singleImage || DEFAULT_SCHEME_IMAGE,
         ];
   const primaryImage = images[0];
 
@@ -483,8 +484,10 @@ export async function updateSaleScheme(id: string, input: Record<string, unknown
     ? input.images.map((u) => String(u).trim()).filter(Boolean)
     : existing.images;
   const singleImage = typeof input.image === "string" && input.image.trim() ? input.image.trim() : "";
-  const images = rawImages.length > 0 ? rawImages : singleImage ? [singleImage] : [existing.image];
-  const primaryImage = images[0] || existing.image;
+  const images = Array.isArray(input.images)
+    ? rawImages.length ? rawImages : [singleImage || DEFAULT_SCHEME_IMAGE]
+    : singleImage ? [singleImage] : existing.images;
+  const primaryImage = images[0] || DEFAULT_SCHEME_IMAGE;
 
   const highlights: string[] =
     input.highlights !== undefined

@@ -45,3 +45,6 @@ pdf_text_dump.txt
 # editor
 .vscode/
 *.code-workspace
+
+# Local property-card demonstration photos
+/public/demo/property-photos/

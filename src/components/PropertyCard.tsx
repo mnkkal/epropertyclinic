@@ -18,6 +18,7 @@ import { formatPrice, createWhatsAppLink, formatVerifiedDate, isWithinContactHou
 import { useAuth } from "@/context/AuthContext";
 import VerificationBadges from "@/components/VerificationBadges";
 import dynamic from "next/dynamic";
+import { useDemoPropertyPhotos } from "@/lib/useDemoPropertyPhotos";
 
 // The verification gate only ever appears after a tenant taps "Connect on
 // WhatsApp", so it (and the OTP flow it pulls in) has no business being in the
@@ -46,10 +47,12 @@ export default function PropertyCard({ property }: { property: Property }) {
 
   // A card is at most ~600 CSS px wide, so 1200 still covers a 2x screen while
   // keeping a full-resolution camera upload from being sent down whole.
-  const images =
+  const demoPhotos = useDemoPropertyPhotos(property.propertyType, property.id);
+  const images = demoPhotos ?? (
     property.images && property.images.length > 0
       ? property.images.map((src) => cdnImage(src, 1200))
-      : ["https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800&q=80"];
+      : ["https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800&q=80"]
+  );
 
   const [touchStartX, setTouchStartX] = useState<number | null>(null);
   const [touchStartY, setTouchStartY] = useState<number | null>(null);
@@ -91,7 +94,8 @@ export default function PropertyCard({ property }: { property: Property }) {
     const diffY = touchStartY - touchEndY;
 
     // Detect horizontal swipe (at least 35px delta and more horizontal than vertical)
-    if (Math.abs(diffX) > Math.abs(diffY) && Math.abs(diffX) > 35) {
+    if (images.length > 1 && Math.abs(diffX) > Math.abs(diffY) && Math.abs(diffX) > 35) {
+      e.preventDefault();
       if (diffX > 0) {
         handleNextImage();
       } else {
@@ -130,7 +134,7 @@ export default function PropertyCard({ property }: { property: Property }) {
       >
         <Link href={`/property/${property.id}`} className="block w-full h-full">
           <Image
-            src={images[activeImageIndex]}
+            src={images[activeImageIndex] ?? images[0]}
             alt={property.title}
             fill
             className="object-cover group-hover:scale-105 transition-transform duration-500"
@@ -189,14 +193,14 @@ export default function PropertyCard({ property }: { property: Property }) {
           <>
             <button
               onClick={handlePrevImage}
-              className="absolute left-2 top-1/2 -translate-y-1/2 p-1.5 rounded-full bg-black/40 text-white hover:bg-black/70 backdrop-blur-xs opacity-0 group-hover:opacity-100 transition-opacity"
+              className="absolute left-2 top-1/2 -translate-y-1/2 p-1.5 rounded-full bg-black/40 text-white hover:bg-black/70 backdrop-blur-xs sm:opacity-0 group-hover:opacity-100 focus-visible:opacity-100 transition-opacity"
               aria-label="Previous photo"
             >
               <ChevronLeft size={16} />
             </button>
             <button
               onClick={handleNextImage}
-              className="absolute right-2 top-1/2 -translate-y-1/2 p-1.5 rounded-full bg-black/40 text-white hover:bg-black/70 backdrop-blur-xs opacity-0 group-hover:opacity-100 transition-opacity"
+              className="absolute right-2 top-1/2 -translate-y-1/2 p-1.5 rounded-full bg-black/40 text-white hover:bg-black/70 backdrop-blur-xs sm:opacity-0 group-hover:opacity-100 focus-visible:opacity-100 transition-opacity"
               aria-label="Next photo"
             >
               <ChevronRight size={16} />
@@ -214,6 +218,12 @@ export default function PropertyCard({ property }: { property: Property }) {
               ))}
             </div>
           </>
+        )}
+
+        {demoPhotos && (
+          <span className="pointer-events-none absolute bottom-2.5 right-2 rounded-full bg-black/60 px-2 py-1 text-[10px] font-bold text-white">
+            Demo photos
+          </span>
         )}
 
         {/* Verification Tiers Overlay Bottom-Left */}

@@ -14,6 +14,17 @@ import {
   RefreshCw,
 } from "lucide-react";
 import { NAGPUR_LOCALITIES } from "@/lib/utils";
+import {
+  ADDRESS_SKIP_REASON_OPTIONS,
+  IDENTITY_DOCUMENT_OPTIONS,
+  IDENTITY_SKIP_REASON_OPTIONS,
+  OWNERSHIP_DOCUMENT_OPTIONS,
+  OTHER_DOCUMENT_OPTION_ID,
+  OTHER_SKIP_REASON_ID,
+  firstVerificationIssue,
+  isVerificationDocumentId,
+  normaliseVerificationPayload,
+} from "@/lib/verification-documents";
 import type { Property } from "@/types";
 
 export interface SaleSchemeFaq {
@@ -636,6 +647,48 @@ export function SalePropertyEditor({
 /* ───────────────────────────────────────────────────────────────────────────
  * 2. INLINE FULL-PAGE RENTAL ROOM / HOME EDITOR (CREATE & EDIT)
  * ─────────────────────────────────────────────────────────────────────────── */
+function RentalVerificationField({ identity }: { identity: boolean }) {
+  const [choice, setChoice] = useState("");
+  const prefix = identity ? "identity" : "address";
+  const types = identity ? IDENTITY_DOCUMENT_OPTIONS : OWNERSHIP_DOCUMENT_OPTIONS;
+  const reasons = identity ? IDENTITY_SKIP_REASON_OPTIONS : ADDRESS_SKIP_REASON_OPTIONS;
+  const isDocument = choice.startsWith("document:");
+  const inputClass = "w-full rounded-xl border border-[#CCE2E5] bg-white px-3 py-2 text-sm";
+
+  return (
+    <fieldset className="space-y-2">
+      <legend className="text-xs font-bold text-[#262A2B]">{identity ? "Identity verification" : "Address verification"}</legend>
+      <select required aria-label={identity ? "Identity verification choice" : "Address verification choice"} name={`${prefix}Choice`} value={choice} onChange={(event) => setChoice(event.target.value)} className={inputClass}>
+        <option value="">Choose a document type or skip reason</option>
+        <optgroup label="Use an existing private document">
+          {types.map(({ id, label }) => <option key={id} value={`document:${id}`}>{label}</option>)}
+        </optgroup>
+        <optgroup label="Skip with a reason">
+          {reasons.map(({ id, label }) => <option key={id} value={`skip:${id}`}>{label}</option>)}
+        </optgroup>
+      </select>
+      {isDocument && (
+        <label className="block space-y-1 text-xs font-bold">
+          <span>Owner’s private document reference</span>
+          <input required name={`${prefix}DocumentId`} className={inputClass} autoComplete="off" />
+        </label>
+      )}
+      {choice === `document:${OTHER_DOCUMENT_OPTION_ID}` && (
+        <label className="block space-y-1 text-xs font-bold">
+          <span>Document name</span>
+          <input required name={`${prefix}Other`} maxLength={120} className={inputClass} />
+        </label>
+      )}
+      {choice === `skip:${OTHER_SKIP_REASON_ID}` && (
+        <label className="block space-y-1 text-xs font-bold">
+          <span>Reason details (optional)</span>
+          <input name={`${prefix}Other`} maxLength={200} className={inputClass} />
+        </label>
+      )}
+    </fieldset>
+  );
+}
+
 export function RentalPropertyEditor({
   initial,
   adminToken,
@@ -718,6 +771,37 @@ export function RentalPropertyEditor({
       return;
     }
 
+    let verification;
+    if (!isEdit) {
+      const form = new FormData(e.currentTarget as HTMLFormElement);
+      const [identityMode, identityChoice] = String(form.get("identityChoice") || "").split(":");
+      const [addressMode, addressChoice] = String(form.get("addressChoice") || "").split(":");
+      const identityId = String(form.get("identityDocumentId") || "").trim();
+      const addressId = String(form.get("addressDocumentId") || "").trim();
+      if ((identityMode === "document" && !isVerificationDocumentId(identityId)) ||
+          (addressMode === "document" && !isVerificationDocumentId(addressId))) {
+        showToast("Enter a valid private document reference.", "error");
+        return;
+      }
+      verification = normaliseVerificationPayload({
+        identityDocType: identityMode === "document" ? identityChoice : undefined,
+        identityDoc: identityMode === "document" ? { id: identityId } : undefined,
+        identityDocOtherName: form.get("identityOther"),
+        identitySkipReason: identityMode === "skip" ? identityChoice : undefined,
+        identitySkipReasonOther: form.get("identityOther"),
+        ownershipDocType: addressMode === "document" ? addressChoice : undefined,
+        ownershipDoc: addressMode === "document" ? { id: addressId } : undefined,
+        ownershipDocOtherName: form.get("addressOther"),
+        addressSkipReason: addressMode === "skip" ? addressChoice : undefined,
+        addressSkipReasonOther: form.get("addressOther"),
+      });
+      const issue = verification ? firstVerificationIssue(verification) : "Complete rental verification.";
+      if (issue) {
+        showToast(issue, "error");
+        return;
+      }
+    }
+
     setSaving(true);
     try {
       const payload = {
@@ -738,13 +822,14 @@ export function RentalPropertyEditor({
         landlordName: landlordName.trim() || "Property Clinic Nagpur",
         landlordPhone: landlordPhone.trim() || "9325586151",
         images,
-        videoUrl: videoUrl.trim() || undefined,
+        videoUrl: videoUrl.trim(),
         description: description.trim(),
         status: publishLive ? "approved" : "pending",
+        ...(!isEdit && { verification }),
       };
 
       const res = await fetch(isEdit ? `/api/properties/${initial!.id}` : "/api/properties", {
-        method: isEdit ? "PATCH" : "POST",
+        method: isEdit ? "PUT" : "POST",
         headers: {
           "Content-Type": "application/json",
           ...(adminToken ? { "x-admin-token": adminToken } : {}),
@@ -1081,6 +1166,13 @@ export function RentalPropertyEditor({
             )}
           </div>
         </div>
+
+        {!isEdit && (
+          <div className="grid gap-4 sm:grid-cols-2">
+            <RentalVerificationField identity />
+            <RentalVerificationField identity={false} />
+          </div>
+        )}
 
         <label className="flex items-center gap-2 text-xs font-bold text-[#262A2B] cursor-pointer">
           <input

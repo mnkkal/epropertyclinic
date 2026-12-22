@@ -1,3 +1,4 @@
+import { isValidSaleCategory, validatePropertyImages } from "@/lib/property-validation";
 import { NextRequest, NextResponse } from "next/server";
 import { db as serverDb } from "@/lib/server-db";
 import {
@@ -9,13 +10,32 @@ import {
 
 export const dynamic = "force-dynamic";
 
+function validateSaleInput(body: unknown, creating: boolean) {
+  if (!body || typeof body !== "object" || Array.isArray(body)) return "Invalid property details.";
+  const input = body as Record<string, unknown>;
+  for (const field of ["title", "locality", "config", "priceLabel"]) {
+    if ((creating || field in input) && (typeof input[field] !== "string" || !input[field].trim())) {
+      return "Title, Nagpur Locality, Configuration/Size, and Price are required.";
+    }
+  }
+  if ("category" in input && !isValidSaleCategory(input.category)) return "Select a valid property category.";
+  if ("images" in input) {
+    const result = validatePropertyImages(input.images);
+    if (!result.ok) return result.error;
+    input.images = result.images;
+  }
+  if ("image" in input && typeof input.image !== "string") return "Enter a valid cover image.";
+  if (typeof input.image === "string" && /^data:/i.test(input.image.trim())) return "Upload the cover image before submitting.";
+  return null;
+}
+
 export async function GET() {
   try {
     const schemes = await listSaleSchemes();
     return NextResponse.json({ success: true, schemes });
   } catch (err: unknown) {
-    const message = err instanceof Error ? err.message : "Failed to load sale schemes";
-    return NextResponse.json({ success: false, error: message, schemes: [] }, { status: 500 });
+    console.error("Failed to load sale schemes", err);
+    return NextResponse.json({ success: false, error: "Failed to load sale schemes", schemes: [] }, { status: 500 });
   }
 }
 
@@ -26,19 +46,15 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ error: "Access Denied: Admin authorization required." }, { status: 401 });
     }
 
-    const body = await req.json();
-    if (!String(body.title || "").trim() || !String(body.locality || "").trim() || !String(body.config || "").trim() || !String(body.priceLabel || "").trim()) {
-      return NextResponse.json(
-        { error: "Title, Nagpur Locality, Configuration/Size, and Price are required." },
-        { status: 400 }
-      );
-    }
+    const body = await req.json().catch(() => null);
+    const error = validateSaleInput(body, true);
+    if (error) return NextResponse.json({ error }, { status: 400 });
 
     const scheme = await createSaleScheme(body);
     return NextResponse.json({ success: true, scheme }, { status: 201 });
   } catch (err: unknown) {
-    const message = err instanceof Error ? err.message : "Failed to create sale property";
-    return NextResponse.json({ error: message }, { status: 500 });
+    console.error("Failed to create sale property", err);
+    return NextResponse.json({ error: "Failed to create sale property" }, { status: 500 });
   }
 }
 
@@ -49,7 +65,9 @@ export async function PUT(req: NextRequest) {
       return NextResponse.json({ error: "Access Denied: Admin authorization required." }, { status: 401 });
     }
 
-    const body = await req.json();
+    const body = await req.json().catch(() => null);
+    const error = validateSaleInput(body, false);
+    if (error) return NextResponse.json({ error }, { status: 400 });
     const id = String(body.id || "").trim();
     if (!id) {
       return NextResponse.json({ error: "Property ID is required." }, { status: 400 });
@@ -61,8 +79,8 @@ export async function PUT(req: NextRequest) {
     }
     return NextResponse.json({ success: true, scheme: updated });
   } catch (err: unknown) {
-    const message = err instanceof Error ? err.message : "Failed to update sale property";
-    return NextResponse.json({ error: message }, { status: 500 });
+    console.error("Failed to update sale property", err);
+    return NextResponse.json({ error: "Failed to update sale property" }, { status: 500 });
   }
 }
 
@@ -82,7 +100,7 @@ export async function DELETE(req: NextRequest) {
     await deleteSaleScheme(id);
     return NextResponse.json({ success: true, message: "Property / scheme removed." });
   } catch (err: unknown) {
-    const message = err instanceof Error ? err.message : "Failed to delete sale scheme";
-    return NextResponse.json({ error: message }, { status: 500 });
+    console.error("Failed to delete sale scheme", err);
+    return NextResponse.json({ error: "Failed to delete sale scheme" }, { status: 500 });
   }
 }
