@@ -22,6 +22,7 @@ import {
   SITE_NAME,
   SITE_URL,
   BUSINESS_ADDRESS,
+  BUSINESS_MAPS_URL,
   BUSINESS_PHONE_DISPLAY,
   BUSINESS_PHONE_E164,
   absoluteUrl,
@@ -50,7 +51,7 @@ export async function generateMetadata({
     `${scheme.title} in ${scheme.locality} — ${scheme.priceLabel} | Property Clinic`;
   const description =
     scheme.seoDescription ||
-    `${scheme.title} (${scheme.config}) in ${scheme.locality}. ${scheme.status}. Starting at ${scheme.priceLabel}. Contact Property Clinic Nagpur (+91 93255 86151) on WhatsApp.`;
+    `${scheme.title} (${scheme.config}) in ${scheme.locality}. ${scheme.status}. Starting at ${scheme.priceLabel}. Contact Property Clinic Nagpur (${BUSINESS_PHONE_DISPLAY}) on WhatsApp.`;
   const canonicalUrl = absoluteUrl(`/schemes/${scheme.slug}`);
   const primaryImage = scheme.images[0] || scheme.image;
 
@@ -132,7 +133,7 @@ export default async function SaleSchemeLandingPage({
           },
           {
             q: `How do I enquire or book a site visit for ${scheme.title}?`,
-            a: `You can message Property Clinic Nagpur directly on WhatsApp (+91 93255 86151) or visit our office at ${BUSINESS_ADDRESS}.`,
+            a: `You can message Property Clinic Nagpur directly on WhatsApp (${BUSINESS_PHONE_DISPLAY}) or visit our office at ${BUSINESS_ADDRESS}.`,
           },
         ];
 
@@ -448,7 +449,7 @@ export default async function SaleSchemeLandingPage({
 
             <div className="pt-3 border-t border-[#E2EFF1] text-xs text-[#485051] space-y-1.5">
               <p className="font-black text-[#262A2B]">{SITE_NAME} Nagpur</p>
-              <p className="leading-relaxed">{BUSINESS_ADDRESS}</p>
+              <a href={BUSINESS_MAPS_URL} target="_blank" rel="noopener noreferrer" className="leading-relaxed hover:underline">{BUSINESS_ADDRESS}</a>
             </div>
           </div>
         </aside>

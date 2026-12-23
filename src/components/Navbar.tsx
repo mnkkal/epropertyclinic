@@ -27,7 +27,7 @@ import {
 } from "lucide-react";
 import { useAuth } from "@/context/AuthContext";
 import { NAGPUR_LOCALITIES, formatTimeAgo, formatPhoneNumber } from "@/lib/utils";
-import { RENTAL_PORTAL_URL, SITE_URL, buildWhatsAppUrl } from "@/lib/site";
+import { BUSINESS_PHONE_DISPLAY, RENTAL_PORTAL_URL, SITE_URL, buildWhatsAppUrl } from "@/lib/site";
 import { AppNotification } from "@/types";
 import VassgoLogo from "@/components/VassgoLogo";
 import { subscribeNeedHelpContext } from "@/lib/need-help-context";
@@ -762,7 +762,7 @@ export default function Navbar() {
                     className="flex items-center justify-center gap-2 px-4 py-3 rounded-2xl font-black text-sm bg-[#343434] text-white"
                   >
                     <MessageCircle size={17} className="text-[#7AC6CE]" />
-                    WhatsApp Enquiry (+91 93255 86151)
+                    WhatsApp Enquiry ({BUSINESS_PHONE_DISPLAY})
                   </a>
                 </div>
               ) : (

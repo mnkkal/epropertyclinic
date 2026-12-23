@@ -34,11 +34,14 @@ export const SITE_TAGLINE = "healthy property for healthy future...";
 export const SITE_CITY = "Nagpur";
 export const SITE_STATE = "Maharashtra";
 
-export const BUSINESS_ADDRESS =
-  "Block No. 56, First Floor, South Ambazari Road, Nagpur, Maharashtra, India 440022";
-export const BUSINESS_PHONE_DISPLAY = "+91 93255 86151";
-export const BUSINESS_PHONE_E164 = "+919325586151";
-export const BUSINESS_WHATSAPP_NUMBER = "919325586151";
+export const BUSINESS_AREA = "Prashant Nagar, Ajni";
+export const BUSINESS_STREET_ADDRESS = `79/4, Yashodham Enclave, ${BUSINESS_AREA}`;
+export const BUSINESS_POSTAL_CODE = "440015";
+export const BUSINESS_ADDRESS = `${BUSINESS_STREET_ADDRESS}, ${SITE_CITY}, ${SITE_STATE} – ${BUSINESS_POSTAL_CODE}`;
+export const BUSINESS_PHONE_DISPLAY = "+91 9823005416";
+export const BUSINESS_PHONE_E164 = BUSINESS_PHONE_DISPLAY.replace(/\s/g, "");
+export const BUSINESS_WHATSAPP_NUMBER = BUSINESS_PHONE_E164.slice(1);
+export const BUSINESS_MAPS_URL = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(BUSINESS_ADDRESS)}`;
 
 export const SOCIAL_LINKS = {
   facebook: "https://www.facebook.com/epropertyclinic/",

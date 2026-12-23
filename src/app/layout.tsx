@@ -12,6 +12,11 @@ import {
   SITE_URL,
   RENTAL_PORTAL_URL,
   BUSINESS_ADDRESS,
+  BUSINESS_AREA,
+  BUSINESS_MAPS_URL,
+  BUSINESS_PHONE_DISPLAY,
+  BUSINESS_POSTAL_CODE,
+  BUSINESS_STREET_ADDRESS,
   BUSINESS_PHONE_E164,
   SOCIAL_LINKS,
   absoluteUrl,
@@ -45,7 +50,7 @@ export const metadata: Metadata = {
     template: "%s | Property Clinic Nagpur",
   },
   description:
-    "Property Clinic Nagpur — trusted real estate advisor for property & flat sell, residential schemes, and verified home rent services in Nagpur. Visit us at South Ambazari Road, Nagpur 440022 or enquire on WhatsApp +91 93255 86151.",
+    `Property Clinic Nagpur — trusted real estate advisor for property & flat sell, residential schemes, and verified home rent services in Nagpur. Visit us at ${BUSINESS_ADDRESS} or enquire on WhatsApp ${BUSINESS_PHONE_DISPLAY}.`,
   applicationName: SITE_NAME,
   authors: [{ name: "Property Clinic Nagpur", url: HOME_URL }],
   creator: "Property Clinic",
@@ -94,7 +99,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Property Clinic — Property & Flat Sell, Schemes & Home Rent in Nagpur",
     description:
-      "Healthy property for healthy future... Property & flat sales, residential schemes, and verified rental homes in Nagpur. South Ambazari Road, Nagpur.",
+      `Healthy property for healthy future... Property & flat sales, residential schemes, and verified rental homes in Nagpur. ${BUSINESS_AREA}, Nagpur.`,
     url: HOME_URL,
     siteName: SITE_NAME,
     images: [
@@ -146,17 +151,13 @@ const jsonLdOrganization = {
         "Property Clinic Nagpur — Real estate brokerage for property & flat sell, residential schemes, and verified home rent service in Nagpur, Maharashtra.",
       address: {
         "@type": "PostalAddress",
-        streetAddress: "Block No. 56, First Floor, South Ambazari Road",
+        streetAddress: BUSINESS_STREET_ADDRESS,
         addressLocality: "Nagpur",
         addressRegion: "Maharashtra",
-        postalCode: "440022",
+        postalCode: BUSINESS_POSTAL_CODE,
         addressCountry: "IN",
       },
-      geo: {
-        "@type": "GeoCoordinates",
-        latitude: 21.1249,
-        longitude: 79.0558,
-      },
+      hasMap: BUSINESS_MAPS_URL,
       areaServed: {
         "@type": "City",
         name: "Nagpur",

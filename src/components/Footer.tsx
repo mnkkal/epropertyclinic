@@ -17,6 +17,7 @@ import {
   SITE_NAME,
   SITE_TAGLINE,
   BUSINESS_ADDRESS,
+  BUSINESS_MAPS_URL,
   BUSINESS_PHONE_DISPLAY,
   BUSINESS_PHONE_E164,
   SOCIAL_LINKS,
@@ -198,7 +199,7 @@ export default function Footer() {
           <div className="space-y-3.5 text-xs text-[#B8CED0]">
             <div className="flex items-start gap-2.5">
               <MapPin size={15} className="text-[#51A7B0] flex-shrink-0 mt-0.5" />
-              <span className="leading-relaxed">{BUSINESS_ADDRESS}</span>
+              <a href={BUSINESS_MAPS_URL} target="_blank" rel="noopener noreferrer" className="leading-relaxed hover:underline">{BUSINESS_ADDRESS}</a>
             </div>
 
             <a

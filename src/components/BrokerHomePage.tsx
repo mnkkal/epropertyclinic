@@ -24,6 +24,9 @@ import {
   SITE_NAME,
   SITE_TAGLINE,
   BUSINESS_ADDRESS,
+  BUSINESS_AREA,
+  BUSINESS_MAPS_URL,
+  BUSINESS_POSTAL_CODE,
   BUSINESS_PHONE_DISPLAY,
   BUSINESS_PHONE_E164,
   RENTAL_PORTAL_URL,
@@ -281,7 +284,7 @@ export default function BrokerHomePage() {
             <div className="lg:col-span-7 space-y-6">
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#B8DCE0] shadow-xs text-xs font-extrabold text-[#2B6E76]">
                 <MapPin size={14} className="text-[#51A7B0]" />
-                <span>South Ambazari Road, Nagpur · Maharashtra 440022</span>
+                <span>{BUSINESS_AREA}, Nagpur · Maharashtra {BUSINESS_POSTAL_CODE}</span>
               </div>
 
               <div className="bg-white/90 inline-block px-4 py-2.5 rounded-2xl border border-[#CCE2E5] shadow-xs">
@@ -752,9 +755,9 @@ export default function BrokerHomePage() {
               Visit Property Clinic Nagpur
             </span>
             <h2 className="text-2xl sm:text-3xl font-black text-white">
-              {SITE_NAME} — South Ambazari Road, Nagpur
+              {SITE_NAME} — {BUSINESS_AREA}, Nagpur
             </h2>
-            <p className="text-sm text-[#C7DCDD] leading-relaxed">{BUSINESS_ADDRESS}</p>
+            <a href={BUSINESS_MAPS_URL} target="_blank" rel="noopener noreferrer" className="block text-sm text-[#C7DCDD] leading-relaxed hover:underline">{BUSINESS_ADDRESS}</a>
 
             <div className="flex flex-wrap items-center gap-3 pt-1">
               <a
