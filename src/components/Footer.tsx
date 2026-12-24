@@ -245,6 +245,10 @@ export default function Footer() {
               Grievance Officer
             </Link>
             <span>·</span>
+            <Link href="/about" className="hover:text-white transition">
+              About Us
+            </Link>
+            <span>·</span>
             <Link href="/how-it-works" className="hover:text-white transition">
               How It Works
             </Link>

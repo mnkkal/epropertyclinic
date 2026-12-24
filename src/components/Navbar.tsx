@@ -321,6 +321,16 @@ export default function Navbar() {
                     Explore Rentals
                   </Link>
                   <Link
+                    href="/about"
+                    className={`hidden 2xl:flex px-2.5 py-1.5 rounded-2xl text-xs font-bold transition items-center gap-1.5 whitespace-nowrap ${
+                      pathname === "/about"
+                        ? "text-[#2B6E76] bg-[#EAF6F7] border border-[#A8D6DB] shadow-2xs"
+                        : "text-[#343434] hover:text-[#2B6E76] hover:bg-[#EFF7F8]"
+                    }`}
+                  >
+                    About Us
+                  </Link>
+                  <Link
                     href="/how-it-works"
                     className={`hidden 2xl:flex px-2.5 py-1.5 rounded-2xl text-xs font-bold transition items-center gap-1.5 whitespace-nowrap ${
                       pathname === "/how-it-works"
